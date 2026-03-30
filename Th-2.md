@@ -9,6 +9,6 @@ There are two ways to have and utilise a data centre.
 1. Data centre on premises
 2. Data centre on cloud
 
-1. On Prem - In the case of on premise data centre, you have to buy land, design and build the infrastructure as required. Install all the hardware and then manage the operational expense.
+**On Prem -** In the case of on premise data centre, you have to buy land, design and build the infrastructure as required. Install all the hardware and then manage the operational expense.
 
-2. Cloud - Cloud solutions are 
+**Cloud -** Cloud solutions are 
