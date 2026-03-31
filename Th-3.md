@@ -1,3 +1,4 @@
 # Difference between Region, AD and FD
 
-<img width="862" height="328" alt="image" src="https://github.com/user-attachments/assets/d86e0d46-88a5-4b5e-b2fe-18bc4df1726f" />
+
+<img width="859" height="326" alt="image" src="https://github.com/user-attachments/assets/d70db4df-af13-4d35-9f74-43f24f179174" />
