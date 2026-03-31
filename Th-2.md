@@ -11,4 +11,6 @@ There are two ways to have and utilise a data centre.
 
 **On Prem -** In the case of on premise data centre, you have to buy land, design and build the infrastructure as required. Install all the hardware and then manage the operational expense.
 
-**Cloud -** Cloud solutions are 
+**Cloud -** Cloud solution is one of the best IT solutions for small and big start-ups. In cloud companies like AWS, GCP, Oracle provides the data centre services on rent. Businesses no longer need to buy and invest in expensive hardware and their operational expenses. 
+
+In the cloud, an individual or organisation can rent the services as per their requirements. All types of modifications are available in the cloud for the clients. 
