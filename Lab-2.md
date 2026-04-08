@@ -47,3 +47,13 @@ Step 6: Next, select the users whom we need to add to the group we are creating.
 Step 7: Now we can see the group we created, and the user we selected is added to this group.
 
 <img width="1574" height="723" alt="image" src="https://github.com/user-attachments/assets/718ab98a-9f61-4050-97ea-dbc3db645954" />
+
+
+Now, if we need to add the same user to multiple groups, then go to the user and look for 'assign user to group'
+
+<img width="1918" height="740" alt="image" src="https://github.com/user-attachments/assets/6b29e2de-b574-44d1-8737-8f083df2a417" />
+
+There, we can select the group and assign the user to another group as well.
+
+<img width="1514" height="801" alt="image" src="https://github.com/user-attachments/assets/c26241a7-d478-4309-8e1e-1f1ce01484f4" />
+
