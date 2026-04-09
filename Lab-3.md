@@ -6,9 +6,9 @@ There are 4 levels of accesses
 
 2. Read - The user can read the files and enter the services, but can not make any modifications.
 
-3. Use - 
+3. Use - These users can make modifications or edit things, but can not create or delete.
 
-4. Manage -
+4. Manage - In this level, the user can make modifications, create or delete services. This is the highest level of access.
 
 
 ## How to create policy
