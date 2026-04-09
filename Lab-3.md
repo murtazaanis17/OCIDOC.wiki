@@ -8,7 +8,7 @@ There are 4 levels of accesses
 
 3. Use - 
 
-4 Manage -
+4. Manage -
 
 
 ## How to create policy
@@ -19,7 +19,8 @@ Open VS Code and give the prompt 'Policy statement for inspect level access in O
 
 <img width="1434" height="699" alt="image" src="https://github.com/user-attachments/assets/3c261ff6-bedd-4a92-ba21-7793e908ace6" />
 
-The syntax for sharing the access is `Allow `<subject>` to `<verb>` `<resource>` in `<location>` where `<conditions>`
+The syntax for sharing the access is **"Allow group (group name) to (verb) (resource) in (compartment name) where (condition)"**
+
 
 Below are the steps to give access-
 
