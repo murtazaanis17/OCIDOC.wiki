@@ -22,7 +22,8 @@ Open VS Code and give the prompt 'Policy statement for inspect level access in O
 The syntax for sharing the access is **"Allow group (group name) to (verb) (resource) in (compartment name) where (condition)"**
 
 
-Below are the steps to give access-
+## How to give access
+
 
 Step 1: Go to Identity & Security and look for 'Policies'
 
