@@ -4,7 +4,7 @@ There are 4 levels of accesses
 
 1. Inspect - This access is used for inspection purposes, especially for cloud auditors.
 
-2. Read - The user can read the files 
+2. Read - The user can read the files and enter the services, but can not make any modifications.
 
 3. Use - 
 
@@ -45,4 +45,15 @@ Step 3: Give the policy name and description, then click on 'show manual editor'
 Step 4: Now, here we will write the policy statement "Allow group Abc_network_group to inspect instance-family in compartment Myntra_network_compartment" then hit Create
 
 <img width="1592" height="749" alt="image" src="https://github.com/user-attachments/assets/4ba33df0-4e76-4fda-bf60-edfdf6388117" />
+
+
+Step 5: To change the access level, click on statements, then click on 'Edit policy statement'
+
+<img width="1571" height="691" alt="image" src="https://github.com/user-attachments/assets/4a787621-e670-487e-b909-afa1b34d3c6e" />
+
+
+
+Step 6: Now, change the access level name from inspect to read and hit Save Changes
+
+<img width="1540" height="805" alt="image" src="https://github.com/user-attachments/assets/4169ec2b-d235-433f-9e59-6007a9514546" />
 
