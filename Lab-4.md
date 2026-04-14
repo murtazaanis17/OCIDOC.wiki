@@ -1,0 +1,16 @@
+# RFC 1918(10.0.0.0/16,172.16.0.0/12:,192.168.0.0/16)
+
+## Networking
+
+While using the internet, to communicate with other computers and servers, we need an identity that is IP (Internet Protocol). The communication happens with the combination of IP and hardware port. Generally, over the web, the port is 443 HTTPS.
+
+There are 2 types of IP broadly-
+
+1. **Public IP Address:** Assigned by your Internet Service Provider (ISP) to your router. This is your "global" address that identifies your network on the open internet.
+
+2. **Private IP Address:** Assigned by your router to individual devices inside your home or office (like your phone or laptop). These are not reachable from the outside world directly, providing a layer of security.
+
+We can look for our public IP address by visiting https://whatismyipaddress.com/
+
+
+
