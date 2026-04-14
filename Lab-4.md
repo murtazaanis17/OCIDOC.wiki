@@ -12,5 +12,7 @@ There are 2 types of IP broadly-
 
 We can look for our public IP address by visiting https://whatismyipaddress.com/
 
+<img width="1604" height="777" alt="image" src="https://github.com/user-attachments/assets/2b927989-47a4-4efc-b583-ba58a48feca2" />
+
 
 
