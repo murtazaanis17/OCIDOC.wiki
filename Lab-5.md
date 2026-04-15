@@ -32,4 +32,8 @@ Visit Subnet Calculator Mxtoolbox
 <img width="1546" height="800" alt="image" src="https://github.com/user-attachments/assets/607ef6ab-88a9-4e0b-ae45-fb047d795028" />
 
 
-Put the IP address and select the 
+
+Put the IP address and select the subnet range (CIDR) to see the complete information about that IP address.
+
+<img width="1020" height="465" alt="image" src="https://github.com/user-attachments/assets/8d7fa7e8-d898-444d-bb7e-296832608435" />
+
