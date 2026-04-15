@@ -41,3 +41,6 @@ Put the IP address and select the subnet range (CIDR) to see the complete inform
 
 <img width="1019" height="474" alt="image" src="https://github.com/user-attachments/assets/cb2d1077-2a01-47b2-bab9-97f3715f30d1" />
 
+
+
+<img width="678" height="333" alt="image" src="https://github.com/user-attachments/assets/67695966-9482-4ddf-85ee-ea33962851ae" />
