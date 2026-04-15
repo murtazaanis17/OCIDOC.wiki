@@ -44,3 +44,6 @@ Put the IP address and select the subnet range (CIDR) to see the complete inform
 
 
 <img width="678" height="333" alt="image" src="https://github.com/user-attachments/assets/67695966-9482-4ddf-85ee-ea33962851ae" />
+
+
+Assigning the IP address is a crucial part of networking. We have to be very careful with the CIDR range.
