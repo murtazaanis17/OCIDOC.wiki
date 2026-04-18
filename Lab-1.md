@@ -8,7 +8,7 @@ There is a hierarchy we need to follow while creating compartments.
 
 Tenancy (root) --> App Compartment --> Services
 
-Below are the steps for creating an apartment.
+Below are the steps for creating a compartment.
 
 Step 1 - Login into OCI account.
 
