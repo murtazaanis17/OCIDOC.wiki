@@ -60,4 +60,47 @@ Step 9: Next, Add SSH keys, download the Private and Public Key
 <img width="1862" height="870" alt="image" src="https://github.com/user-attachments/assets/ccccb829-a011-4d6d-835d-c49b70c9aac4" />
 
 
-Step 10: 
+
+
+Step 10: Next go on Storage, select the boot volume as 100 GB
+
+<img width="1864" height="788" alt="image" src="https://github.com/user-attachments/assets/f51dc8e8-702a-4b8a-8c38-7038ece4e4f5" />
+
+
+Step 11: Check the estimated cost
+
+<img width="1867" height="857" alt="image" src="https://github.com/user-attachments/assets/96b1c349-5bc7-415b-8f5d-0eda1e7cebef" />
+
+
+
+Step 12: Next, review all the sections we filled so far and hit "Create"
+
+<img width="1864" height="805" alt="image" src="https://github.com/user-attachments/assets/b7579172-be99-45b8-85d0-d7a985f5ee26" />
+
+<img width="1589" height="785" alt="image" src="https://github.com/user-attachments/assets/d906ecef-e8f8-460d-9427-06419e825965" />
+
+
+Now we can check the instance in the compartment we created and which public and private IP is assigned.
+
+<img width="1868" height="770" alt="image" src="https://github.com/user-attachments/assets/415a5c1c-86f8-457c-907d-36f7249634f7" />
+
+
+Step 13: Next, download the PuTTY Gen and convert the private key
+
+<img width="801" height="579" alt="image" src="https://github.com/user-attachments/assets/497625b5-4f3d-499c-bd74-3e76b202b527" />
+
+<img width="806" height="584" alt="image" src="https://github.com/user-attachments/assets/405bc252-296c-4514-bbf7-cde8448ffec4" />
+
+Next we will use the PuTTY software to connect our machine to the server
+
+<img width="596" height="542" alt="image" src="https://github.com/user-attachments/assets/56be29a0-f4ab-4f3f-a6dc-2134ba1b12d8" />
+
+<img width="598" height="540" alt="image" src="https://github.com/user-attachments/assets/0a4a0403-2be5-490b-8f72-91e15ec3b38d" />
+
+<img width="813" height="589" alt="image" src="https://github.com/user-attachments/assets/5b3c3772-f4c8-4948-9bb6-49a42732205a" />
+
+<img width="823" height="525" alt="image" src="https://github.com/user-attachments/assets/e149087d-d5b9-4418-a140-6a5722561c9a" />
+
+<img width="825" height="519" alt="image" src="https://github.com/user-attachments/assets/b7f48450-0884-420e-ae7b-2aa8b4e2cd4c" />
+
+<img width="822" height="516" alt="image" src="https://github.com/user-attachments/assets/c6c75500-ff24-46b0-a80e-59dd6842c927" />
