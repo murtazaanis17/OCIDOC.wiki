@@ -2,7 +2,8 @@
 
 Step 1: Go to instances
 
-<img width="1564" height="639" alt="image" src="https://github.com/user-attachments/assets/a250fde6-5831-4d43-a5b8-5fa36afde0bb" />
+<img width="1572" height="759" alt="image" src="https://github.com/user-attachments/assets/b842b1ad-cba8-4fb0-b914-f9baf2423c89" />
+
 
 Step 2: Open the instance and then click on Monitoring
 
