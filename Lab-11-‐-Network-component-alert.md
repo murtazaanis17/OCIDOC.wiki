@@ -15,3 +15,8 @@ Step 2: Give the name and description, then specify rule conditions
 <img width="1860" height="778" alt="image" src="https://github.com/user-attachments/assets/f827cf65-ca3c-436f-8d40-71e1cf54adf2" />
 
 <img width="1592" height="641" alt="image" src="https://github.com/user-attachments/assets/0ac5c10d-9d34-4149-ac8d-635f70bea0eb" />
+
+
+Since the wrong compartment was selected, I moved the resource to the right compartment, i.e. Hub_network_compartment
+
+<img width="1587" height="791" alt="image" src="https://github.com/user-attachments/assets/2e9d9b17-8c26-4cca-95c6-b8561c60796f" />
