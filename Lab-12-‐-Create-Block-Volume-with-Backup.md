@@ -158,6 +158,8 @@ Run fdisk/dev/sdb command, and type m for help
 
 <img width="826" height="210" alt="image" src="https://github.com/user-attachments/assets/0aa00098-d8fe-49d9-b543-187d22986306" />
 
+.
+
 <img width="824" height="513" alt="image" src="https://github.com/user-attachments/assets/83c9844f-34e6-4319-841f-52b103750285" />
 
 Type “n” to create a new partition
