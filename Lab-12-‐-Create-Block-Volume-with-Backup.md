@@ -235,6 +235,9 @@ mount –t ext4 /dev/mapper/vg_u01-lv_u01 /u01
 
 <img width="819" height="520" alt="image" src="https://github.com/user-attachments/assets/295de32e-e092-48dc-9e8a-4218dcce5736" />
 
+.
+
+
 <img width="826" height="312" alt="image" src="https://github.com/user-attachments/assets/420b6a20-7682-4652-8636-295d3546dbe9" />
 
 Now we can see the logical volume is mounted.
@@ -247,4 +250,13 @@ vi /etc/fstab
 
 /dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2
 
+<img width="813" height="519" alt="image" src="https://github.com/user-attachments/assets/2991780e-b064-4d61-bc9f-b144d751f6f6" />
+
+
+Next, reboot the server and check if the mounted volume is there or not
+
+<img width="1525" height="791" alt="image" src="https://github.com/user-attachments/assets/97c474fa-9b34-4515-aaa8-7636d633679c" />
+
+
+<img width="809" height="408" alt="image" src="https://github.com/user-attachments/assets/f49ac635-4c6a-41fe-82d1-a7355147f42e" />
 
