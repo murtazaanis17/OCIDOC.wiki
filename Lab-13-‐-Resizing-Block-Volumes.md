@@ -36,7 +36,7 @@ lsblk -ap /dev/sdb | head -2
 
 3. Now, Edit the copied rescan command according to the current requirement (i.e., which disk we want to upgrade)
 
-<img width="812" height="325" alt="image" src="https://github.com/user-attachments/assets/de234dfa-57a7-4a0c-adf2-d681fea631ec" />
+
 
 
 
@@ -56,6 +56,8 @@ echo "1" | sudo tee /sys/class/block/sdb/device/rescan
 4. Then run lsblk command to check disk size has increased or not
 
 
+<img width="812" height="325" alt="image" src="https://github.com/user-attachments/assets/de234dfa-57a7-4a0c-adf2-d681fea631ec" />
 
 
+## Step 3: Verify whether the partition exists
 
