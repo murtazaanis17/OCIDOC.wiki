@@ -27,6 +27,35 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevd<paste dev
 
 2. We also check the current size of the specific disk we want to increase
 
+```
+lsblk -ap /dev/sdb | head -2
+```
+
+<img width="815" height="363" alt="image" src="https://github.com/user-attachments/assets/1ff9a620-94df-4c49-bc5d-584ec31ddba9" />
+
+
+3. Now, Edit the copied rescan command according to the current requirement (i.e., which disk we want to upgrade)
+
+<img width="812" height="325" alt="image" src="https://github.com/user-attachments/assets/de234dfa-57a7-4a0c-adf2-d681fea631ec" />
+
+
+
+
+
+```
+sudo dd iflag=direct if=/dev/sdb of=/dev/null count=1
+```
+
+```
+echo "1" | sudo tee /sys/class/block/sdb/device/rescan
+```
+
+<img width="811" height="275" alt="image" src="https://github.com/user-attachments/assets/0d0ac2aa-c3c3-4cc2-8fe9-ab0b5d060169" />
+
+
+4. Then run lsblk command to check disk size has increased or not
+
+
 
 
 
