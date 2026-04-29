@@ -15,3 +15,18 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevd<paste dev
 
 <img width="1381" height="726" alt="image" src="https://github.com/user-attachments/assets/134a2dad-81c5-46fd-82b2-917a380b7358" />
 
+
+## Step 2: Increase Disk Size
+
+"Next, we will receive a rescan command that needs to be run in PuTTY to increase the size of the block volume.
+
+1. Before running this command, we will check the size of block volume
+
+<img width="651" height="423" alt="image" src="https://github.com/user-attachments/assets/8dc56f29-189e-4385-96dc-9cb29a23a570" />
+
+
+2. We also check the current size of the specific disk we want to increase
+
+
+
+
