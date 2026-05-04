@@ -1,4 +1,4 @@
-## Step 1: Detach Block Volume
+## Step 1: Run commands in puTTY
 
 Before detaching the Block volume, Please use the steps below to confirm the block volume data on the new instance.
 
@@ -76,6 +76,8 @@ Before detaching the volume in OCI, we'll remove the last line from the fstab fi
 
 <img width="823" height="498" alt="image" src="https://github.com/user-attachments/assets/7c4a70c4-3357-4c89-847b-41f2aa18a036" />
 
+
+## Step 2: Now detach BV using console
 
 Finally, we will detach block volume in OCI
 
