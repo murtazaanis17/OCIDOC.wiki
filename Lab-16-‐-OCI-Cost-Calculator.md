@@ -34,13 +34,14 @@ The OCI Cost Estimator (often referred to as the OCI Cost Calculator) is a free,
 
 6. In the utilisation section, we can edit the number of days and hours to calculate more precise costing.
 
-<img width="1861" height="794" alt="image" src="https://github.com/user-attachments/assets/d8d804e0-5df6-4cae-b85e-72643b209aa0" />
+<img width="461" height="565" alt="image" src="https://github.com/user-attachments/assets/f4cc8def-f1cc-4224-b3ff-4d18a286b663" />
 
 
 7. At the top right-hand corner, the monthly estimated cost for all the services selected can be checked.
 
 
-![Uploading image.png…]()
+<img width="1861" height="794" alt="image" src="https://github.com/user-attachments/assets/d8d804e0-5df6-4cae-b85e-72643b209aa0" />
+
 
 
 
