@@ -52,7 +52,7 @@ OCI object storage is a highly scalable, durable, and low-cost storage service d
 <img width="1565" height="785" alt="image" src="https://github.com/user-attachments/assets/6c7eb318-f4ae-4e40-b558-e54f369bdc47" />
 
 
-Next we will upload the object.
+## Upload objects in bucket
 
 1. Go to objects and click on upload objects
 
@@ -67,3 +67,42 @@ Next we will upload the object.
 3. Now click on upload objects
 
 <img width="1821" height="772" alt="image" src="https://github.com/user-attachments/assets/e5eaf57e-2a84-4171-84fe-d82a74649df4" />
+
+4. We can see that object has been uploaded.
+
+<img width="1514" height="617" alt="image" src="https://github.com/user-attachments/assets/e8a92387-fdff-463a-9289-fa1726c2d335" />
+
+
+## Create Pre-Authenticated request
+
+- pre-authenticated request (PAR) for a bucket in Oracle Cloud Infrastructure (OCI), you're basically giving someone a special link that lets them interact with that bucket — without needing to log in.
+
+
+1. Go to management and click on Create pre-authenticated request
+
+<img width="1162" height="676" alt="image" src="https://github.com/user-attachments/assets/4b0024b1-8ecf-435c-ae34-73c55d5736aa" />
+
+
+2. Give the name, select the target as object, paste the name of object as it is uploaded. 
+
+<img width="1633" height="638" alt="image" src="https://github.com/user-attachments/assets/c67292bf-45a9-43d5-b8c0-2c64c0013bb5" />
+
+
+3. select the access type and duration for which the data can be accessed.
+
+<img width="1072" height="452" alt="image" src="https://github.com/user-attachments/assets/528b8809-d8f5-4b24-b746-d1b21e0bccd6" />
+
+
+4. click on create pre-authenticated request and copy the URL
+
+<img width="1531" height="793" alt="image" src="https://github.com/user-attachments/assets/fa2b001e-7091-48e1-82c6-fbe2da19388c" />
+
+
+5. Share the URL with the person who requested for it. They will have the access until the set timeline and access level.
+
+
+<img width="1759" height="929" alt="image" src="https://github.com/user-attachments/assets/9129ed4a-6533-4462-83a3-9624a34e8ba2" />
+
+
+
+
