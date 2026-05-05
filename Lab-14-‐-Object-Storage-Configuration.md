@@ -104,5 +104,53 @@ OCI object storage is a highly scalable, durable, and low-cost storage service d
 <img width="1759" height="929" alt="image" src="https://github.com/user-attachments/assets/9129ed4a-6533-4462-83a3-9624a34e8ba2" />
 
 
+## Lifecycle Rule
+
+
+1. Go to Policies, under Lifecycle policy rules, click on create rule
+
+<img width="1262" height="572" alt="image" src="https://github.com/user-attachments/assets/6f49b385-03cd-44e3-bb47-4c5613911219" />
+
+
+2. Give the name, select target as object, then lifecycle action as 'move to archive' and number of days.
+
+<img width="1461" height="632" alt="image" src="https://github.com/user-attachments/assets/1121ecc8-d3a3-4e12-ae49-9532d5f662bd" />
+
+
+3. In Advance policy, click on add statement
+
+<img width="1269" height="647" alt="image" src="https://github.com/user-attachments/assets/c03f6d24-6a42-44a7-9d61-20186439efb0" />
+
+
+<img width="1654" height="649" alt="image" src="https://github.com/user-attachments/assets/bd6282d5-5ed6-4e8b-b863-cda75486b323" />
+
+
+4. click on create rule
+
+<img width="1547" height="516" alt="image" src="https://github.com/user-attachments/assets/18c34843-a19e-4b66-912c-ac0b33c1e7c3" />
+
+
+## Create Retention rule
+
+A retention rule in an OCI bucket is like putting a “do not delete or change” sticker on your files — for a set amount of time.
+
+During that time, nobody can delete or change those files — not even admins.
+You can choose between: (a) Time-bound rules (e.g. keep for 90 days) (b) Indefinite rules (keep forever until you remove the rule) And if you lock the rule, it becomes permanent — even Oracle Support can’t undo it. So it’s powerful, but you’ve got to use it carefully.
+
+
+1. click on create rule under Retention rules section
+
+ 
+<img width="1534" height="485" alt="image" src="https://github.com/user-attachments/assets/c0390a84-caed-4f2b-a39c-9056e5eba1d9" />
+
+
+2. Give the name, select retention rule type, and duration
+
+<img width="1430" height="681" alt="image" src="https://github.com/user-attachments/assets/3e21b507-87df-4c3f-8ea2-02eaa36d973e" />
+
+3. Click on create rule
+
+<img width="1555" height="481" alt="image" src="https://github.com/user-attachments/assets/d56249dc-447d-4e7b-81ae-99637254686d" />
+
 
 
