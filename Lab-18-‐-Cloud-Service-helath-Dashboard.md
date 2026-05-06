@@ -11,3 +11,15 @@
 
 
 <img width="1836" height="908" alt="image" src="https://github.com/user-attachments/assets/8522d49a-2902-4cfa-b330-67550138396b" />
+
+Here you can find the region wise if there is any service disruption has happened. You can check all the announcement here.
+
+3. In the top left-hand corner, click on the History tab and find all the previous instances.
+
+<img width="1798" height="607" alt="image" src="https://github.com/user-attachments/assets/4ba6dad7-966f-4123-8c5e-f2a230056a4a" />
+
+
+<img width="1664" height="754" alt="image" src="https://github.com/user-attachments/assets/f3612ec6-99e6-4c9d-9408-da7a3a13ad73" />
+
+
+<img width="1683" height="823" alt="image" src="https://github.com/user-attachments/assets/2dff7f85-4e66-4a63-a370-358562d8d3ae" />
