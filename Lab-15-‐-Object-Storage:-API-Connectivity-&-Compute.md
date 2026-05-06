@@ -117,4 +117,55 @@ Select default now and for password, enter N/A
 
 <img width="1064" height="442" alt="image" src="https://github.com/user-attachments/assets/57814493-e4b6-47f4-9b49-2cac6c13fd57" />
 
-<img width="1064" height="442" alt="image" src="https://github.com/user-attachments/assets/2af672b6-6b1e-4cda-83ee-3e9abfb78c8e" />
+
+Open .oci folder
+
+view config file using cat command
+
+Ensure that all the details are accurate and match what you initially entered while creating the configuration file.
+
+<img width="807" height="158" alt="image" src="https://github.com/user-attachments/assets/4f0060ee-55a5-4f53-9bb0-04f3b0ef1be5" />
+
+.
+
+<img width="1047" height="167" alt="image" src="https://github.com/user-attachments/assets/abeacb0f-ee2d-42f9-b9fc-4138742ed0c5" />
+
+Use the cat command to view the API public key and copy it into Notepad for later use.
+
+
+<img width="932" height="326" alt="image" src="https://github.com/user-attachments/assets/f4e9a2c7-0dfa-4e1b-b739-1f4303542f1d" />
+
+
+## Step 3: Setting Up API Key for OCI User
+
+
+1. Navigate to the user section within the default domain under Identity & Security
+
+<img width="1587" height="773" alt="image" src="https://github.com/user-attachments/assets/135c147d-df0b-4a53-ab5f-e339d5839560" />
+
+
+<img width="1047" height="701" alt="image" src="https://github.com/user-attachments/assets/3bd5b680-1bd1-40ba-89d4-766d9f238339" />
+
+
+2. paste the public key under add API section
+
+<img width="1538" height="802" alt="image" src="https://github.com/user-attachments/assets/8ed3fec5-d367-4832-95ca-bf2195776911" />
+
+
+3. Now you can match the configuration file preview, verify the generated unique combination
+
+<img width="1490" height="598" alt="image" src="https://github.com/user-attachments/assets/ffe29992-9974-4130-ba5f-0636a5c0d00b" />
+
+
+The bucket is now successfully linked to the instance, allowing us to transfer the backup from the instance to the bucket.
+
+Run the command below to transfer the file to the bucket 
+
+<img width="1052" height="439" alt="image" src="https://github.com/user-attachments/assets/a839caf5-a7bd-447e-a161-e4982ea33e5d" />
+
+
+As we can see, there is an error in transferring the file to the bucket
+
+We need to create the policy
+
+
