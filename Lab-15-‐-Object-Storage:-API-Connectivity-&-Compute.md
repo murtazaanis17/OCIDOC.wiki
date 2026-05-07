@@ -164,8 +164,10 @@ Run the command below to transfer the file to the bucket
 <img width="1052" height="439" alt="image" src="https://github.com/user-attachments/assets/a839caf5-a7bd-447e-a161-e4982ea33e5d" />
 
 
-As we can see, there is an error in transferring the file to the bucket
+As we can see object has been uploaded successfully
 
-We need to create the policy
 
+<img width="806" height="160" alt="image" src="https://github.com/user-attachments/assets/28c25b6f-6974-4d04-8de6-5a63d1b3efea" />
+
+<img width="1546" height="766" alt="image" src="https://github.com/user-attachments/assets/c4cfc9e8-027a-420d-8ebc-42ca72b2d38f" />
 
