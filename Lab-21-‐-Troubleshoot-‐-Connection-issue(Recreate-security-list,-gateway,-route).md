@@ -87,4 +87,38 @@ Egress rule is outgoing traffic from your network, which is lenient in nature.
 <img width="981" height="506" alt="image" src="https://github.com/user-attachments/assets/a46d5cd6-2d5b-46b6-a31f-feb846a8d868" />
 
 
-4. go to the gateway 
+4. go to the gateway. There is an internet gateway
+
+<img width="1541" height="646" alt="image" src="https://github.com/user-attachments/assets/0251d889-f340-44e2-922b-0fd58285d296" />
+
+5. Delete the internet gateway
+
+<img width="1538" height="570" alt="image" src="https://github.com/user-attachments/assets/c3850340-fca9-4667-9b44-e3a6da4bb744" />
+
+<img width="1552" height="415" alt="image" src="https://github.com/user-attachments/assets/35343a1a-da7a-464d-bda9-f0863708b614" />
+
+
+6. Now try to create route rule 
+
+<img width="1765" height="674" alt="image" src="https://github.com/user-attachments/assets/db5ac907-bbdc-43d4-9890-77106b4164c0" />
+
+We are not able to create route rule
+
+7. Let's add the internet gateway back
+
+<img width="1499" height="490" alt="image" src="https://github.com/user-attachments/assets/a094d13f-ac99-44e5-946d-902888318bc3" />
+
+
+8. Now create the route rule again
+
+<img width="1850" height="758" alt="image" src="https://github.com/user-attachments/assets/fc131ef0-5e99-42e9-9591-b336bdd022fc" />
+
+<img width="1554" height="527" alt="image" src="https://github.com/user-attachments/assets/e001b089-9182-48e0-b8be-4522eb1bc956" />
+
+
+9. Let's try to log in to puTTY
+
+<img width="828" height="302" alt="image" src="https://github.com/user-attachments/assets/70908e1f-4b50-4b15-98d2-4e20d74f4456" />
+
+
+We are able to log in.
