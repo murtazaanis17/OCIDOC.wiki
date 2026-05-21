@@ -62,3 +62,5 @@ Security compliance
 Ability to disable/revoke keys
 
 This is the method you were configuring for Object Storage.
+
+<img width="941" height="623" alt="image" src="https://github.com/user-attachments/assets/3e8e6c64-00cd-4ca6-8d86-032902f419bd" />
