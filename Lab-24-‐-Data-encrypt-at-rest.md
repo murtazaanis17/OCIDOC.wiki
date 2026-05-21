@@ -48,6 +48,8 @@ Advantages:
 
 Easy to use
 No key management effort
+
+
 2. Customer-Managed Keys (Vault/KMS)
 
 You manage keys using OCI Vault.
