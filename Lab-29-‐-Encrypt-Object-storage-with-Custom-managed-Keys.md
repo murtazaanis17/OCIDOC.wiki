@@ -24,3 +24,17 @@
 
 As we see the error, so let's add the policy statement first
 
+5. Go to the policies and add this statement
+
+```
+Allow service objectstorage-us-ashburn-1 to use keys in compartment Hub_Compute_and_Storage_Compartment
+```
+
+<img width="1549" height="683" alt="image" src="https://github.com/user-attachments/assets/16f7e376-e88e-49a6-9c2a-258335d983f8" />
+
+
+6. Now go to our bucket and assign the vault and key
+
+<img width="1584" height="748" alt="image" src="https://github.com/user-attachments/assets/7043e603-78ff-4897-9b79-5e76c98d7eb2" />
+
+The object storage is now secured using a custom-managed key
