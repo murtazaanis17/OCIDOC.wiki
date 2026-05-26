@@ -67,4 +67,25 @@ OCI mainly has 2 types:
 
 ## How to apply tags
 
-1. 
+1. Go to the instances and enter into the instance then look for tags
+
+<img width="1336" height="528" alt="image" src="https://github.com/user-attachments/assets/990a7bf6-9aad-4c6d-9caf-2685ad5ad0da" />
+
+
+2. Click on tags and then click on add
+
+<img width="1532" height="626" alt="image" src="https://github.com/user-attachments/assets/ebc3e023-aa53-4760-9141-de06a3e93372" />
+
+
+3. Select the namespace which you have created, tag key and value
+
+<img width="1489" height="761" alt="image" src="https://github.com/user-attachments/assets/4329fc89-f8df-4598-9b6f-3b95dc19691a" />
+
+
+4. Click on add tags
+
+<img width="1513" height="674" alt="image" src="https://github.com/user-attachments/assets/518b76be-3c9b-4d5e-805e-16ad3a889474" />
+
+
+Now you can see that this instance has been tagged under the prod team and with the owner's name darsh. So in future, if we need cost tracking of services that are created under owner Darsh, we can filter out easily.
+
