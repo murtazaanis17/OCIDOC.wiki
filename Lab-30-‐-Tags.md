@@ -89,3 +89,10 @@ OCI mainly has 2 types:
 
 Now you can see that this instance has been tagged under the prod team and with the owner's name darsh. So in future, if we need cost tracking of services that are created under owner Darsh, we can filter out easily.
 
+
+5. We can add these tags under any service, lets add it in block volume
+
+<img width="1565" height="714" alt="image" src="https://github.com/user-attachments/assets/928eeb6e-962e-475e-a0e5-9c99acda1721" />
+
+
+<img width="1286" height="672" alt="image" src="https://github.com/user-attachments/assets/a0e98d39-bbed-4b36-a5f3-52b02406d3e6" />
