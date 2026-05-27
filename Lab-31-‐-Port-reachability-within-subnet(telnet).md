@@ -62,3 +62,38 @@ Default SL has been removed
 8. As we can see, we are getting fatal error - connection timed out
 
 <img width="1091" height="609" alt="image" src="https://github.com/user-attachments/assets/81a2cb06-4843-4c61-8e8d-aed6a695c3cc" />
+
+
+Now we will add the ingress rule. We need to add a rule for incoming traffic.
+
+9. Go to the custom SL and add ingress rule
+
+<img width="1484" height="774" alt="image" src="https://github.com/user-attachments/assets/6b8dff0a-48ca-40c6-a3c5-89593a8da888" />
+
+
+10. Click on Add ingress rule
+
+<img width="1625" height="638" alt="image" src="https://github.com/user-attachments/assets/712bdaa5-afc5-4e46-b5f5-a729cba87b76" />
+
+
+11. Source CIDR will be the IP address of network from which we need to allow login to server
+
+<img width="720" height="452" alt="image" src="https://github.com/user-attachments/assets/6f147674-883e-4967-978c-9e452700409e" />
+
+
+12. Select TCP protocol and Port will be 22 as we are using SSH connection
+
+<img width="1851" height="599" alt="image" src="https://github.com/user-attachments/assets/afd71cdf-6de5-475b-bb2d-4423afafe084" />
+
+
+13. Click on add rule and then try to login to server via puTTy
+
+<img width="1523" height="446" alt="image" src="https://github.com/user-attachments/assets/655c25e4-5964-4894-a8dc-33da7dbdd3e3" />
+
+
+14. open putty and login
+
+<img width="818" height="355" alt="image" src="https://github.com/user-attachments/assets/201b366a-6eb0-4556-8f0b-57ab1a30df78" />
+
+
+As we see that server now can be accessed.
