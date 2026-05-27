@@ -17,7 +17,7 @@
 <img width="1224" height="760" alt="image" src="https://github.com/user-attachments/assets/200a6c40-b786-4032-be3b-4a20bd33bf69" />
 
 
-**Now add customer SL and remove default SL from public subnet**
+**Now add custom SL and remove default SL from public subnet**
 
 
 1. Go to the VCN and click on subnet
