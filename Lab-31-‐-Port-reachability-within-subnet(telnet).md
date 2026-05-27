@@ -12,7 +12,7 @@
 <img width="1191" height="292" alt="image" src="https://github.com/user-attachments/assets/a00354f4-6c55-4b2a-818c-b948a1c229fa" />
 
 
-3. A customer SL has been created
+3. A custom SL has been created
 
 <img width="1224" height="760" alt="image" src="https://github.com/user-attachments/assets/200a6c40-b786-4032-be3b-4a20bd33bf69" />
 
@@ -36,7 +36,7 @@
 <img width="1428" height="463" alt="image" src="https://github.com/user-attachments/assets/418f5838-41b8-4da5-809b-b02e73b0ac3c" />
 
 
-4. Select the customer SL from the dropdown and hit add security list
+4. Select the custom SL from the dropdown and hit add security list
 
 <img width="1879" height="772" alt="image" src="https://github.com/user-attachments/assets/8bbf8ce9-ce88-4acf-aee3-62aeddb58f6b" />
 
