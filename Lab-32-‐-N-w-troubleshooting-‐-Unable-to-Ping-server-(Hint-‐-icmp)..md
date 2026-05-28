@@ -22,4 +22,17 @@ We also need a egress rule because outgoing traffic need to be allowed
 <img width="796" height="507" alt="image" src="https://github.com/user-attachments/assets/712568fc-298c-4df6-861b-b9c4ce475359" />
 
 
-4. 
+4. Now, let's run the telnet command
+
+<img width="819" height="97" alt="image" src="https://github.com/user-attachments/assets/041de3f3-5fea-49c8-8698-fcdd71afe076" />
+
+
+5. Let's add ingress and egress rule
+
+<img width="1574" height="837" alt="image" src="https://github.com/user-attachments/assets/e06afa3e-7837-4cd4-aeba-55f5af52b9d6" />
+
+
+6. Run telnet again
+
+<img width="820" height="124" alt="image" src="https://github.com/user-attachments/assets/f48080a8-840e-425e-8aeb-bf2b6698d168" />
+
