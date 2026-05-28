@@ -97,3 +97,38 @@ Now we will add the ingress rule. We need to add a rule for incoming traffic.
 
 
 As we see that server now can be accessed.
+
+## Ping command
+
+1. Try to ping google.com, as we can see, it is not responding because there is no egress rule written in our custom SL
+
+<img width="813" height="234" alt="image" src="https://github.com/user-attachments/assets/c537c06a-18c1-43f0-95c8-cc2f32c238b1" />
+
+
+2. Go to the custom SL and add egress rule
+
+<img width="1668" height="537" alt="image" src="https://github.com/user-attachments/assets/6752b7b7-6c2f-4235-a246-4966419af1b2" />
+
+
+3. As soon as we added egress rule, ping started responding
+
+<img width="825" height="484" alt="image" src="https://github.com/user-attachments/assets/b27bac15-c22c-4216-a68e-a4507d2bb7e9" />
+
+4. Now try to run telnet
+
+<img width="813" height="166" alt="image" src="https://github.com/user-attachments/assets/a8444ecd-4208-4daa-8eb5-c3dd9c1fad4e" />
+
+
+5. First install the telnet
+
+<img width="821" height="165" alt="image" src="https://github.com/user-attachments/assets/e969a500-4165-4444-a1c1-2668c12990d1" />
+
+
+6. Since there is no egress rule with TCP protocol, this telnet command is unable to download files
+
+<img width="1524" height="411" alt="image" src="https://github.com/user-attachments/assets/c411f9a0-c4a1-4ff7-a256-3be4855d9274" />
+
+7. Now try the telnet command again
+
+<img width="826" height="197" alt="image" src="https://github.com/user-attachments/assets/48dce2db-5c15-425a-aaa3-6df0c0d4ab5b" />
+
