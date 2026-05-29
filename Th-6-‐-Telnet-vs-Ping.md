@@ -57,14 +57,14 @@ telnet google.com 80
 
 **What Telnet Checks**
 
-Whether the destination port is open
-Whether the service is accepting connections
+* Whether the destination port is open
+* Whether the service is accepting connections
 
 **Common Uses**
 
-Testing web server ports (80/443)
-Testing SSH port (22)
-Testing mail server ports (25)
+* Testing web server ports (80/443)
+* Testing SSH port (22)
+* Testing mail server ports (25)
 
 **Limitation**
 
