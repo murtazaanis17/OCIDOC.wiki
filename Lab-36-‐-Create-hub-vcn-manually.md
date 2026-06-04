@@ -79,4 +79,27 @@ Now we will add a rule to the custom route table
 
 Now we will have to add the security rules so that traffic from source can reach to the server.
 
-We will create an instance and then test the VCN
+**We will create an instance and then test the VCN**
+
+
+9. Go to navigation menu >> compute >> instance >> Create instance
+
+<img width="966" height="580" alt="image" src="https://github.com/user-attachments/assets/76b325a8-6dd1-491b-ab9a-d8fb1a8d8890" />
+
+.
+
+<img width="1501" height="340" alt="image" src="https://github.com/user-attachments/assets/823a4547-ea21-44d7-bd17-6443b4dce4be" />
+
+
+10. Now we will go to the puTTY and try to log in to the server but before that we need to add ingress rule to allow the incoming traffic
+
+<img width="1402" height="374" alt="image" src="https://github.com/user-attachments/assets/0e4b7b0f-4da7-4b27-a5c1-43e6090c553f" />
+
+
+11. we have added ingress rule. Now try to login
+
+<img width="825" height="296" alt="image" src="https://github.com/user-attachments/assets/4dff4f4d-be04-4d35-b972-4fffa2530531" />
+
+
+**We have successfully created new VCN and then instance and able to login to the server as well.**
+
