@@ -97,10 +97,10 @@ systemctl restart firewalld
 
 Since we re getting "Connection refused", that's actually a very useful result.
 
-✅ Network connectivity is working.
-✅ Routing is working.
-✅ OCI Security Lists/NSGs are likely allowing the traffic.
-✅ The target server is reachable.
+* Network connectivity is working.
+* Routing is working.
+* OCI Security Lists/NSGs are likely allowing the traffic.
+* The target server is reachable.
 
 ❌ The target server is not accepting connections on port 443.
 
