@@ -32,6 +32,36 @@ systemctl status firewalld
 
 As we can see, firewall is enabled and running
 
+We can disable and make it inactive using this command.
+
+```
+systemctl stop firewalld
+```
+<img width="814" height="364" alt="image" src="https://github.com/user-attachments/assets/3b7928dc-2364-4101-a983-bb061e10a80f" />
+
+In this state, if reboot is done, so firewall will become active again so we need to disable it as well
+
+```
+systemctl disable firewalld
+```
+
+<img width="822" height="328" alt="image" src="https://github.com/user-attachments/assets/aa00ddc6-0838-436d-9d90-28c9fcfca19e" />
+
+
+We will not be able to check allowed ports if it is disabled
+
+<img width="812" height="105" alt="image" src="https://github.com/user-attachments/assets/45e83836-dfd9-45da-8b48-08ab53c21a51" />
+
+
+So we need to start the firewall by this command
+
+```
+systemctl start firewalld
+```
+
+<img width="820" height="340" alt="image" src="https://github.com/user-attachments/assets/d9a8ad51-3bfc-494b-afa2-2bcda8bc81c1" />
+
+
 4. Check allowed ports
 
 ```
