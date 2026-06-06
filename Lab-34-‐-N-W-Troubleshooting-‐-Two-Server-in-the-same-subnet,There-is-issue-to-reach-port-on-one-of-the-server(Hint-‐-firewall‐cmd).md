@@ -22,7 +22,7 @@ telnet 10.0.0.6 443
 
 It is not working, so we will keep troubleshooting
 
-3. Check firewall status
+3. Check server side firewall status
 
 ```
 systemctl status firewalld
