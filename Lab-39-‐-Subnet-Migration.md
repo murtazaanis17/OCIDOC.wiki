@@ -14,30 +14,15 @@ and you want to move it to:
 
 Changing the VM's network attachment from Subnet-A to Subnet-B is called subnet migration.
 
-### Why Perform Subnet Migration?
+## How to perform subnet migration
 
-* Network redesign or restructuring
-* Better security segmentation
-* Moving workloads to a different environment
-* Expanding IP address space
-* Separating production and test workloads
-* Compliance requirements
+We have a client requirement to perform a subnet migration. We are going to create a step-by-step plan for the same.
 
-**In OCI (Oracle Cloud Infrastructure)**
+This will be the steps to perform in the given timeline
 
-For an OCI compute instance, subnet migration typically means:
+<img width="1345" height="460" alt="image" src="https://github.com/user-attachments/assets/44a191e4-f700-430a-91dd-5152f7c79ce3" />
 
-* Detach the VNIC from the current subnet (if applicable).
-* Create or attach a VNIC in the target subnet.
-* Update routing, security lists, and NSGs.
-* Verify connectivity.
+The total estimated time for the subnet migration is **6 hrs and 40 mins**
 
-**Things to Check Before Migration**
 
-* IP address changes
-* Route tables
-* Security Lists / NSGs
-* DNS records
-* Load Balancer configurations
-* Firewall rules
-* Application dependencies
+
