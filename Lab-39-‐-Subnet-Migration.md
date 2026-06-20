@@ -6,11 +6,11 @@ Subnet Migration is the process of moving a resource (such as a server, VM, appl
 
 Suppose you have a VM in:
 
-* Subnet-A: 10.0.1.0/24
+* Subnet-A: 10.0.0.0/24
 
 and you want to move it to:
 
-* Subnet-B: 10.0.2.0/24
+* Subnet-B: 10.0.0.0/28
 
 Changing the VM's network attachment from Subnet-A to Subnet-B is called subnet migration.
 
