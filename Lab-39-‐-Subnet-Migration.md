@@ -25,4 +25,6 @@ This will be the steps to perform in the given timeline
 The total estimated time for the subnet migration is **6 hrs and 40 mins**
 
 
+<img width="484" height="534" alt="image" src="https://github.com/user-attachments/assets/b94b0588-0144-4d75-8287-be6ff0740c01" />
+
 
