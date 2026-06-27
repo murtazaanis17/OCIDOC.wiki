@@ -1,5 +1,7 @@
 In this lab, we will see how to create an instance on the backend using Terraform. This process improves efficiency, allowing n instances to be created in seconds.
 
+# Method 1 - Using code editor
+
 ## How to create a stack
 
 1. Go to compute >> Instances >> create instance >> give name and other details
@@ -144,4 +146,28 @@ terraform destroy
 9. Verify the termination of instance in the console.
 
 <img width="1220" height="257" alt="image" src="https://github.com/user-attachments/assets/9a5854c9-580c-44ff-bbc7-6d44ce56d3e9" />
+
+
+# Method 2 - Using console
+
+1. Go to stacks >> terraform instance >> Action >> Plan
+
+<img width="1239" height="544" alt="image" src="https://github.com/user-attachments/assets/10296926-bcca-4558-afac-8c1b3aa84ff8" />
+
+
+2. Here check the logs and confirm the job with apply command
+
+<img width="1230" height="415" alt="image" src="https://github.com/user-attachments/assets/2a95bbcf-7ae7-4060-8a72-9f1385847d35" />
+
+3. Click on action then apply
+
+<img width="1282" height="584" alt="image" src="https://github.com/user-attachments/assets/ca66fdfe-5cb4-40dd-8eb2-e46e8f7bb61c" />
+
+4. We can go to instances and verify the status of the instance
+
+<img width="1210" height="390" alt="image" src="https://github.com/user-attachments/assets/ef87c41c-56c2-4e14-a42c-b90c585435ed" />
+
+**As we can see, it has started provisioning**
+
+5. Now, if we need to terminate this instance, we will go to stacks that we have created and click on destroy from action tab
 
