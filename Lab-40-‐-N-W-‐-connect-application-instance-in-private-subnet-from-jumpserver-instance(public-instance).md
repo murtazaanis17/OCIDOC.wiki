@@ -11,3 +11,12 @@ Here in this lab, we are going to create an instance using a private subnet, the
 <img width="1072" height="604" alt="image" src="https://github.com/user-attachments/assets/338582e2-7671-430b-a972-598313c659d5" />
 
 **Private subnet has been created**
+
+## Create instance under pvt subnet
+
+1. Go to compute >> instances >> create instance
+
+<img width="897" height="509" alt="image" src="https://github.com/user-attachments/assets/35e01cdc-f969-4e65-86cc-7f6d20c33242" />
+
+
+2. 
