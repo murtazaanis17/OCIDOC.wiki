@@ -171,3 +171,10 @@ terraform destroy
 
 5. Now, if we need to terminate this instance, we will go to stacks that we have created and click on destroy from action tab
 
+<img width="1236" height="472" alt="image" src="https://github.com/user-attachments/assets/3f5b0a81-e0cb-4f77-9697-9937ec4c4bf4" />
+
+<img width="1247" height="420" alt="image" src="https://github.com/user-attachments/assets/4b81603d-9b13-4cdb-845f-59b99e1fa662" />
+
+6. Check the instance status now
+
+<img width="1254" height="376" alt="image" src="https://github.com/user-attachments/assets/a5591eb3-934d-4543-aade-45c696625851" />
