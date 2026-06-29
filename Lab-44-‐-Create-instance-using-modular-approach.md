@@ -25,3 +25,4 @@ Each resource is created as a separate module.
 <img width="201" height="495" alt="image" src="https://github.com/user-attachments/assets/0725bf85-6b32-4dc0-b147-aee8ce47a740" />
 
 Each module works independently.
+
