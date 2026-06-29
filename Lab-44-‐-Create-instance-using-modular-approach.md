@@ -6,17 +6,9 @@ A modular approach to create an instance means breaking the instance creation pr
 
 Everything is defined in a single file:
 
-Create VCN
-   ↓
-Create Subnet
-   ↓
-Create Security List
-   ↓
-Create NSG
-   ↓
-Create Instance
-   ↓
-Attach Boot Volume
+<img width="149" height="228" alt="image" src="https://github.com/user-attachments/assets/1403ee3e-9ee2-4331-8060-8f439408e2be" />
+
+
 
 **Problems:**
 
@@ -30,29 +22,6 @@ Attach Boot Volume
 
 Each resource is created as a separate module.
 
-Project
-│
-├── Network Module
-│      ├── VCN
-│      ├── Subnet
-│      ├── Route Table
-│      └── Security List
-│
-├── Compute Module
-│      ├── Instance
-│      ├── Boot Volume
-│      └── VNIC
-│
-├── Storage Module
-│      ├── Block Volume
-│      └── Object Storage
-│
-├── IAM Module
-│      ├── Groups
-│      ├── Policies
-│      └── Users
-│
-└── Root Module
-       Calls all modules
+<img width="201" height="495" alt="image" src="https://github.com/user-attachments/assets/0725bf85-6b32-4dc0-b147-aee8ce47a740" />
 
 Each module works independently.
