@@ -26,3 +26,10 @@ Each resource is created as a separate module.
 
 Each module works independently.
 
+Now we are going to first create a few folders to keep the code easily manageable and clean. This will help us working on different directory any time with less confusion.
+
+## Create Instance Module
+
+1. First create a folder named Instance module
+
+<img width="400" height="145" alt="image" src="https://github.com/user-attachments/assets/25014170-afae-47fe-9c33-eb5f9d8fff86" />
