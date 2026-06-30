@@ -26,10 +26,31 @@ Each resource is created as a separate module.
 
 Each module works independently.
 
-Now we are going to first create a few folders to keep the code easily manageable and clean. This will help us working on different directory any time with less confusion.
+
+Now we are going to first create a few folders to keep the code easily manageable and clean. This will help us working on different directory any time with less confusion. This is how we are creating modular approach.
+
+## Create provider file
+
+1. Create provider.tf and move the provider section into it
+
+<img width="389" height="145" alt="image" src="https://github.com/user-attachments/assets/b88ddda7-e2f0-490f-96f1-71b0eabe3f8f" />
+
+<img width="1132" height="230" alt="image" src="https://github.com/user-attachments/assets/df6ff32c-7bed-4221-91f9-242001ebf2df" />
+
+2. Now we will run the code and see if its still reading it or not
+
+<img width="596" height="304" alt="image" src="https://github.com/user-attachments/assets/eba82721-49e9-4107-b49f-0f754ac72208" />
+
+Yes, as we can see it is still able to plan to create an instance.
+
 
 ## Create Instance Module
 
-1. First create a folder named Instance module
+1. First, create two folders named Instance module and Dev which is env
 
 <img width="400" height="145" alt="image" src="https://github.com/user-attachments/assets/25014170-afae-47fe-9c33-eb5f9d8fff86" />
+
+
+
+2. Now, all the important codes (Main, privkey, provider) that are the base of creating different instances will be moved into the Instance_Module 
+
