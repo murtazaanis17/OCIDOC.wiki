@@ -67,5 +67,65 @@ Yes, as we can see it is still able to plan to create an instance.
 <img width="1135" height="240" alt="image" src="https://github.com/user-attachments/assets/11bcca0e-e670-4314-964f-c47e7386c9fa" />
 
 
-4. Now we will write those parameters in the instance file which we need to change.
+6. Now we will write those parameters in the instance file which we need to change.
+
+<img width="496" height="190" alt="image" src="https://github.com/user-attachments/assets/94c87e75-5dbe-4135-a546-8c4e0e1af663" />
+
+7. Next, we will work on this and make it error free. now in the main.tf file we will make this parameter as variables
+
+<img width="536" height="495" alt="image" src="https://github.com/user-attachments/assets/593cf81e-e6d2-4054-95f4-6ad18cf0f518" />
+
+8. Since the variables are not defined anywhere so we will create a file under instance module named variables.tf
+
+<img width="396" height="151" alt="image" src="https://github.com/user-attachments/assets/9c62fa76-e7ed-4f2a-9b24-f7ed63a6d3d2" />
+
+.
+
+<img width="521" height="386" alt="image" src="https://github.com/user-attachments/assets/46477a51-c6b8-4950-b2b8-1d9fc145ab93" />
+
+9. Now in the instance file we can see there are many errors so we will work on removing these erros
+
+<img width="679" height="189" alt="image" src="https://github.com/user-attachments/assets/35f073f9-546d-46c2-b3a7-ac512f633904" />
+
+.
+
+<img width="513" height="301" alt="image" src="https://github.com/user-attachments/assets/154a51fe-e51d-43f4-a408-2d0c82a75fba" />
+
+
+Now all the errors of instance file have gone.
+
+10. Lets run the init plan and apply command to create the instance.
+
+```
+terraform init
+terraform plan
+terraform apply
+```
+
+<img width="640" height="464" alt="image" src="https://github.com/user-attachments/assets/8fd71cc3-2073-4836-8b81-8f7f5a361c95" />
+
+.
+
+<img width="635" height="502" alt="image" src="https://github.com/user-attachments/assets/3a23214e-da6b-4e55-a4bc-ff7318ddb9a6" />
+
+.
+
+<img width="786" height="520" alt="image" src="https://github.com/user-attachments/assets/b84b4a96-aaaf-4a7d-bbb7-b4062308a8a3" />
+
+.
+
+<img width="826" height="336" alt="image" src="https://github.com/user-attachments/assets/123de151-a38c-4e95-b0ae-8b745d5f978b" />
+
+Now we will see in the console
+
+<img width="1225" height="358" alt="image" src="https://github.com/user-attachments/assets/c7b13a13-3637-4573-892d-f9298d5ecacd" />
+
+
+Now try to delete this from backend
+
+```
+terraform destroy
+```
+<img width="1209" height="376" alt="image" src="https://github.com/user-attachments/assets/ca9825e7-e5ea-4547-916c-7f9f3e6cb4e9" />
+
 
