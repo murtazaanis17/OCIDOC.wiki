@@ -48,9 +48,24 @@ Yes, as we can see it is still able to plan to create an instance.
 
 1. First, create two folders named Instance module and Dev which is env
 
-<img width="400" height="145" alt="image" src="https://github.com/user-attachments/assets/25014170-afae-47fe-9c33-eb5f9d8fff86" />
+<img width="237" height="69" alt="image" src="https://github.com/user-attachments/assets/71426b97-4fc2-4012-a0b7-a3f9c6b3e5bf" />
+
+2. Move all the files into dev
+
+<img width="239" height="139" alt="image" src="https://github.com/user-attachments/assets/fe8928ac-12aa-4a8f-9095-115ca1c2f2ab" />
+
+3. create a file named main.tf under instance module folder and paste the entire code of instance.tf here
+
+<img width="793" height="504" alt="image" src="https://github.com/user-attachments/assets/f0a4d9f2-ff7b-4aee-8e3f-1eb137417707" />
+
+4. Now we will move, all those codes that are base to create each instance, into the instance module folder like provider and privkey
+
+<img width="1115" height="300" alt="image" src="https://github.com/user-attachments/assets/956309ba-faab-49db-a8f0-c938fee08ea7" />
+
+5. We need to update path of privkey in provider file when key location is changed.
+
+<img width="1135" height="240" alt="image" src="https://github.com/user-attachments/assets/11bcca0e-e670-4314-964f-c47e7386c9fa" />
 
 
-
-2. Now, all the important codes (Main, privkey, provider) that are the base of creating different instances will be moved into the Instance_Module 
+4. Now we will write those parameters in the instance file which we need to change.
 
