@@ -136,3 +136,14 @@ terraform destroy
 <img width="1236" height="358" alt="image" src="https://github.com/user-attachments/assets/b3e69c45-b4bb-47df-ab28-fa35e638b2d1" />
 
 
+## Create instance in test env
+
+1. We will create one more folder and paste the instance code there with a different module name and display name.
+
+<img width="1236" height="474" alt="image" src="https://github.com/user-attachments/assets/83f9d5ac-2df2-4189-be05-b751ad2c0a2e" />
+
+.
+
+<img width="1224" height="484" alt="image" src="https://github.com/user-attachments/assets/fc3707c9-f678-4548-b9ec-fb971c3a6751" />
+
+As we can see, test instance has been created and this time have created under private subnet.
