@@ -89,7 +89,7 @@ Yes, as we can see it is still able to plan to create an instance.
 
 .
 
-<img width="513" height="301" alt="image" src="https://github.com/user-attachments/assets/154a51fe-e51d-43f4-a408-2d0c82a75fba" />
+<img width="780" height="273" alt="image" src="https://github.com/user-attachments/assets/d206b828-3864-4afe-86a3-a4fce825cff4" />
 
 
 Now all the errors of instance file have gone.
@@ -102,30 +102,37 @@ terraform plan
 terraform apply
 ```
 
-<img width="640" height="464" alt="image" src="https://github.com/user-attachments/assets/8fd71cc3-2073-4836-8b81-8f7f5a361c95" />
+<img width="689" height="488" alt="image" src="https://github.com/user-attachments/assets/b0147a05-e891-4634-b53c-ec26a652519f" />
 
 .
 
-<img width="635" height="502" alt="image" src="https://github.com/user-attachments/assets/3a23214e-da6b-4e55-a4bc-ff7318ddb9a6" />
+<img width="864" height="472" alt="image" src="https://github.com/user-attachments/assets/fe2dc490-e9fc-47d8-b82b-bb17e9226f5a" />
 
-.
-
-<img width="786" height="520" alt="image" src="https://github.com/user-attachments/assets/b84b4a96-aaaf-4a7d-bbb7-b4062308a8a3" />
-
-.
-
-<img width="826" height="336" alt="image" src="https://github.com/user-attachments/assets/123de151-a38c-4e95-b0ae-8b745d5f978b" />
 
 Now we will see in the console
 
-<img width="1225" height="358" alt="image" src="https://github.com/user-attachments/assets/c7b13a13-3637-4573-892d-f9298d5ecacd" />
+<img width="1233" height="429" alt="image" src="https://github.com/user-attachments/assets/68bbc1cb-beab-4f95-9f9a-4c07947d1828" />
 
 
-Now try to delete this from backend
+11. Now try to make some changes from the backend. We will change the memory.
+
+<img width="464" height="193" alt="image" src="https://github.com/user-attachments/assets/e2c06d3b-b2e2-4477-8a78-952637af6405" />
+
+Run the plan command
+
+<img width="645" height="486" alt="image" src="https://github.com/user-attachments/assets/527361ba-e29d-4f4a-b18c-3f4cf88908a2" />
+
+<img width="654" height="508" alt="image" src="https://github.com/user-attachments/assets/311ad5cd-eabc-4fab-935e-374d459bff03" />
+
+12. The changes have been done. we will go to console and verify it
+
+<img width="448" height="326" alt="image" src="https://github.com/user-attachments/assets/f68e54b0-8619-48d7-a7e9-7b777468dbd7" />
+
+13. Now we can destroy this.
 
 ```
 terraform destroy
 ```
-<img width="1209" height="376" alt="image" src="https://github.com/user-attachments/assets/ca9825e7-e5ea-4547-916c-7f9f3e6cb4e9" />
+<img width="1236" height="358" alt="image" src="https://github.com/user-attachments/assets/b3e69c45-b4bb-47df-ab28-fa35e638b2d1" />
 
 
