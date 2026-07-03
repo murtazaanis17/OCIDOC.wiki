@@ -6,12 +6,13 @@
 
 2. Now, create the main file where the compartment code will be
 
-<img width="875" height="240" alt="image" src="https://github.com/user-attachments/assets/5dcb1681-f149-4ffc-93ba-f73ba8fb2233" />
+<img width="787" height="221" alt="image" src="https://github.com/user-attachments/assets/4ab6425f-cbd9-44eb-ae6e-35981877c4f0" />
 
 
 3. Next, we will define the variables
 
-<img width="660" height="346" alt="image" src="https://github.com/user-attachments/assets/9f289aed-65be-44f9-b3a2-3d40627b632b" />
+
+<img width="465" height="318" alt="image" src="https://github.com/user-attachments/assets/4fb9b383-916f-40e7-bc0b-6a2d8e17db1b" />
 
 
 4. Now we will add the provider file as it is and private key as well.
