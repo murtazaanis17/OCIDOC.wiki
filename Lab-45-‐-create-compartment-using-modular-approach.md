@@ -1,1 +1,36 @@
-## How to create compartment
+## How to create a compartment
+
+1. First, we will create the compartment module folder to keep the path clean.
+
+<img width="355" height="94" alt="image" src="https://github.com/user-attachments/assets/a079baa6-c392-4f93-a76d-0851951dd528" />
+
+2. Now, create the main file where the compartment code will be
+
+<img width="875" height="240" alt="image" src="https://github.com/user-attachments/assets/5dcb1681-f149-4ffc-93ba-f73ba8fb2233" />
+
+
+3. Next, we will define the variables
+
+<img width="660" height="346" alt="image" src="https://github.com/user-attachments/assets/9f289aed-65be-44f9-b3a2-3d40627b632b" />
+
+
+4. Now we will add the provider file as it is and private key as well.
+
+<img width="987" height="368" alt="image" src="https://github.com/user-attachments/assets/317ce7c9-f432-4ad0-b6c3-f13e7833ea67" />
+
+<img width="931" height="523" alt="image" src="https://github.com/user-attachments/assets/2052070a-ad6b-406b-ac15-4828ca0d8297" />
+
+
+5. Now we will create compartment file where the module will be written
+
+<img width="1350" height="315" alt="image" src="https://github.com/user-attachments/assets/877bed87-78b9-4850-b603-5ae6615504a4" />
+
+6. Now we will run the terraform init, plan, apply
+
+<img width="1076" height="502" alt="image" src="https://github.com/user-attachments/assets/3a68f00c-7c45-4c7c-9c73-b75e88d33f47" />
+
+<img width="992" height="496" alt="image" src="https://github.com/user-attachments/assets/976da824-2136-45b8-8546-48deb95e3288" />
+
+7. Go to console and verify this
+
+<img width="1233" height="530" alt="image" src="https://github.com/user-attachments/assets/231e2afb-f039-4289-8f2f-401e4f62f077" />
