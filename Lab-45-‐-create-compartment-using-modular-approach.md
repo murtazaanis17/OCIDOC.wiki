@@ -46,7 +46,29 @@
 
 2. We will add one more compartment code in the same module file so both will get created at the same time
 
-<img width="1022" height="333" alt="image" src="https://github.com/user-attachments/assets/f00c8888-3cef-4da4-810d-d2861b3a8c3e" />
+<img width="1017" height="291" alt="image" src="https://github.com/user-attachments/assets/ddafb531-c5f8-4fc7-90a2-cec1547e0918" />
 
 
-3. 
+3. run terraform init, plan, apply
+
+```
+terraform init
+```
+
+```
+terraform plan
+```
+
+```
+terraform apply
+```
+
+<img width="937" height="490" alt="image" src="https://github.com/user-attachments/assets/acdebd81-a476-4f6f-8724-307bf4968281" />
+
+
+<img width="927" height="497" alt="image" src="https://github.com/user-attachments/assets/cb47a440-437f-458a-b258-0b666731c608" />
+
+4. Let's check in the console
+
+<img width="1229" height="450" alt="image" src="https://github.com/user-attachments/assets/8561dbd1-3a1c-463a-8a25-caa2bd993174" />
+
