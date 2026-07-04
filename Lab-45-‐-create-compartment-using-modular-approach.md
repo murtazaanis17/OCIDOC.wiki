@@ -35,3 +35,18 @@
 7. Go to console and verify this
 
 <img width="1233" height="530" alt="image" src="https://github.com/user-attachments/assets/231e2afb-f039-4289-8f2f-401e4f62f077" />
+
+## Create service compartment
+
+1. Now we will add another module where we will create 2 compartments for services
+
+<img width="251" height="399" alt="image" src="https://github.com/user-attachments/assets/f44c6ec0-3fd0-4392-88a6-f27bce03f803" />
+
+<img width="996" height="297" alt="image" src="https://github.com/user-attachments/assets/fe2c8433-84c0-469e-8c15-9468f07fd11f" />
+
+2. We will add one more compartment code in the same module file so both will get created at the same time
+
+<img width="1022" height="333" alt="image" src="https://github.com/user-attachments/assets/f00c8888-3cef-4da4-810d-d2861b3a8c3e" />
+
+
+3. 
