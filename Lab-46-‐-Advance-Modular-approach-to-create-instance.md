@@ -6,7 +6,18 @@ We will make create one more variable file which will define the variables writt
 <img width="1109" height="532" alt="image" src="https://github.com/user-attachments/assets/b75e484a-fe74-4625-a4e3-cb21f0c031b0" />
 
 
-2. Now in instance tfvar file, we will add parameters which gets used to create new instance and edit instance.
+2. Now in the instance tfvar file, we will add parameters which gets used to create new instance and edit instance
 
+<img width="880" height="296" alt="image" src="https://github.com/user-attachments/assets/fb00984e-63c9-4e8d-afe9-2c4cdc3155f7" />
+
+3. In the module code, now instead of  hardcoded values, we will make them variables
+
+<img width="969" height="370" alt="image" src="https://github.com/user-attachments/assets/77365354-dd5a-472e-b443-b0a87896585e" />
+
+4. Next, we will define this variable in a new variable file, which was created in the first step
+
+<img width="843" height="492" alt="image" src="https://github.com/user-attachments/assets/0f3f8a2a-e78d-477e-8bff-944ba96e3928" />
+
+5. 
 
 
