@@ -18,6 +18,8 @@ We will make create one more variable file which will define the variables writt
 
 <img width="843" height="492" alt="image" src="https://github.com/user-attachments/assets/0f3f8a2a-e78d-477e-8bff-944ba96e3928" />
 
-5. 
+5. Now we will use a new variable which will have multiple sub variables of different type
 
+<img width="779" height="384" alt="image" src="https://github.com/user-attachments/assets/3226ae1e-1e98-43b7-8c3e-44c0c477b07e" />
 
+6. 
