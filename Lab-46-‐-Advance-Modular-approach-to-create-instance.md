@@ -41,3 +41,7 @@ We will make create one more variable file which will define the variables writt
 The instances have been created
 
 <img width="1258" height="412" alt="image" src="https://github.com/user-attachments/assets/b7b998db-e807-4ebe-8b55-9a8205aa404c" />
+
+By "terraform destroy" command, you can terminate the instances.
+
+<img width="1284" height="513" alt="image" src="https://github.com/user-attachments/assets/94841bb3-a5bc-43bd-adbe-c23ff986876d" />
