@@ -1,7 +1,9 @@
-1. I am facing this below error while creating child service compartments
+## Problem 1 -  
+I am facing this below error while creating child service compartments
 
 <img width="1197" height="245" alt="image" src="https://github.com/user-attachments/assets/5206cd02-216b-403b-9777-c32301e0a2b0" />
 
+## Solution -
 Now I tried to get error cleared from AI and I came to know that path was not properly defined
 
 I changed path from "/home/Murtazaani/compartment_module" to "/home/Murtazaani/compartment_code/compartment_module"
