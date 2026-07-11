@@ -22,4 +22,6 @@ We will make create one more variable file which will define the variables writt
 
 <img width="779" height="384" alt="image" src="https://github.com/user-attachments/assets/3226ae1e-1e98-43b7-8c3e-44c0c477b07e" />
 
-6. 
+6. here we will use for each function to call all the parameters each time to create multiple instances.
+
+<img width="941" height="274" alt="image" src="https://github.com/user-attachments/assets/2f5100da-6e54-47a6-a84d-1e2e13861bf8" />
