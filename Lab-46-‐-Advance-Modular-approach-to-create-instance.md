@@ -25,3 +25,19 @@ We will make create one more variable file which will define the variables writt
 6. here we will use for each function to call all the parameters each time to create multiple instances.
 
 <img width="941" height="274" alt="image" src="https://github.com/user-attachments/assets/2f5100da-6e54-47a6-a84d-1e2e13861bf8" />
+
+7. Since there was error of provider block location so i moved the provider block from instance module folder to dev folder
+
+<img width="243" height="389" alt="image" src="https://github.com/user-attachments/assets/993524f8-f478-403f-9bb4-27055f898135" />
+
+8. Now while running the init, it worked but when I plan it said variables are not declared so after troubleshooting I made these changed in instance.tf file
+
+<img width="1032" height="220" alt="image" src="https://github.com/user-attachments/assets/a9f3dc43-e821-4194-86ed-1785137cb6a7" />
+
+9. After this change, the code has run successfully
+
+<img width="1445" height="500" alt="image" src="https://github.com/user-attachments/assets/1c4ee809-b40a-4259-a762-6a6647e40155" />
+
+The instances have been created
+
+<img width="1258" height="412" alt="image" src="https://github.com/user-attachments/assets/b7b998db-e807-4ebe-8b55-9a8205aa404c" />
