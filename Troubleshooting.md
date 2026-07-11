@@ -38,4 +38,13 @@ but now it is showing error that variables are not declared
 
 <img width="1187" height="273" alt="image" src="https://github.com/user-attachments/assets/6a0751a8-362f-4f8a-9707-b6714833fb4d" />
 
+So We are adding the display name should come from each instance's configuration:
+
+<img width="880" height="236" alt="image" src="https://github.com/user-attachments/assets/02c56051-75b2-4002-9f86-6ac3d02954c5" />
+
+After this change, the code has run successfully
+
+<img width="1082" height="544" alt="image" src="https://github.com/user-attachments/assets/80defe85-51a8-44e1-ae4f-a0a32e615969" />
+
+
 
