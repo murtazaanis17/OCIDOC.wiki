@@ -1,5 +1,5 @@
 In this lab, we are going to use advance approach to create an instance or any service where we do not need to create a different module each time.
-We will make create one more variable file which will define the variables written under module.
+We will create one more variable file, which will define the variables written under the module.
 
 1. We will create two more files under dev folder.
 
