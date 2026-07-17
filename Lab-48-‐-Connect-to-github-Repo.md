@@ -1,3 +1,5 @@
+## What is Github Repo
+
 A GitHub repository (often called a repo) is a storage space on GitHub where you keep all the files for a project, along with the complete history of changes made to those files. It is the basic unit for storing and collaborating on software projects.
 
 Think of it like a project folder in the cloud that also keeps track of every change.
@@ -12,3 +14,15 @@ A repository can contain:
 🔄 Pull requests for reviewing and merging changes
 📜 A complete version history of the project
 
+## How to create repo for code
+
+1. visit the github website and log in with your gmail
+
+<img width="1511" height="708" alt="image" src="https://github.com/user-attachments/assets/5c64e296-d536-4726-846d-021550e1eb26" />
+
+
+2. Click on New tab
+
+<img width="617" height="362" alt="image" src="https://github.com/user-attachments/assets/dae11900-c2cc-4413-91e0-82e0dd259d70" />
+
+3. 
