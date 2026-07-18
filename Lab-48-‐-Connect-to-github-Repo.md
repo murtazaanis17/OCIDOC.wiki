@@ -25,4 +25,10 @@ A repository can contain:
 
 <img width="617" height="362" alt="image" src="https://github.com/user-attachments/assets/dae11900-c2cc-4413-91e0-82e0dd259d70" />
 
-3. 
+3. Now enter all the details, repo name, description, visibility, and add readme. and hit create repository
+
+<img width="830" height="718" alt="image" src="https://github.com/user-attachments/assets/894722a4-8cf2-48b3-adea-75a3b4a69b1a" />
+
+.
+
+<img width="1055" height="572" alt="image" src="https://github.com/user-attachments/assets/bf92de77-e680-4f61-9d36-7d7039569633" />
