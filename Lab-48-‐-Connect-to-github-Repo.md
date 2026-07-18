@@ -63,4 +63,35 @@ git status
 ```
 <img width="1052" height="342" alt="image" src="https://github.com/user-attachments/assets/e4d5bd88-acc8-4890-8842-8d1de5e2e9ad" />
 
-8. 
+
+8. Next we will add origin which is the https link by this command
+
+```
+git remote add origin https://github.com/murtazaanis17/oci_codes_terraform.git
+```
+
+<img width="1077" height="345" alt="image" src="https://github.com/user-attachments/assets/c406a6b8-5024-49c3-b495-ad3f4d59d062" />
+
+
+9. Now we have to initialise commit
+
+```
+git commit -m "initial commit"
+```
+
+<img width="985" height="338" alt="image" src="https://github.com/user-attachments/assets/fc9ed839-0236-4fce-989e-7deb98a709a4" />
+
+
+10. Now we will give the name and email id and then run commit command again
+
+<img width="939" height="269" alt="image" src="https://github.com/user-attachments/assets/ded43345-597e-4769-95c8-78a94ae07e76" />
+
+
+11. Now we will try to push the code 
+
+```
+git push -u origin master
+```
+<img width="1024" height="508" alt="image" src="https://github.com/user-attachments/assets/7e9aee04-8ec4-4e3a-b9da-47034fd368c7" />
+
+12. as we try to push, it is asking for authentication\
