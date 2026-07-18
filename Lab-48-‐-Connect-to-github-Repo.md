@@ -100,3 +100,6 @@ git push -u origin master
 
 
 13. as we can see that all codes have been pushed.
+
+<img width="913" height="469" alt="image" src="https://github.com/user-attachments/assets/f24168d9-c7a2-4162-9703-d33754c7694b" />
+
