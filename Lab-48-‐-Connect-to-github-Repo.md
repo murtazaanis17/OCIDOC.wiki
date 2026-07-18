@@ -32,3 +32,35 @@ A repository can contain:
 .
 
 <img width="1055" height="572" alt="image" src="https://github.com/user-attachments/assets/bf92de77-e680-4f61-9d36-7d7039569633" />
+
+4. Next click on code section and copy the https link
+
+<img width="1047" height="594" alt="image" src="https://github.com/user-attachments/assets/ff7f5c1c-6ee8-4cdb-93af-de374271261b" />
+
+5. Now we will clone this repo using git clone command
+
+```
+git clone https://github.com/murtazaanis17/oci_codes_terraform.git
+```
+<img width="869" height="199" alt="image" src="https://github.com/user-attachments/assets/8b3b8ca2-d3c1-499a-8e69-b961d0346fff" />
+
+6. Now we will stage the folder by add command and before that we will initialise git
+
+```
+git init
+```
+
+```
+git add .
+```
+
+<img width="961" height="518" alt="image" src="https://github.com/user-attachments/assets/cde661cf-4312-468d-b1b6-b96b2262f333" />
+
+7. next run the git status command
+
+```
+git status
+```
+<img width="1052" height="342" alt="image" src="https://github.com/user-attachments/assets/e4d5bd88-acc8-4890-8842-8d1de5e2e9ad" />
+
+8. 
