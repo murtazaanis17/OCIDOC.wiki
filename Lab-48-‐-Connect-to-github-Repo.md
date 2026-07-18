@@ -94,4 +94,9 @@ git push -u origin master
 ```
 <img width="1024" height="508" alt="image" src="https://github.com/user-attachments/assets/7e9aee04-8ec4-4e3a-b9da-47034fd368c7" />
 
-12. as we try to push, it is asking for authentication\
+12. as we try to push, it is asking for authentication. Authenticate with git username and a token
+
+<img width="784" height="377" alt="image" src="https://github.com/user-attachments/assets/3599b0e3-4262-4f51-9925-4668ba8769d1" />
+
+
+13. as we can see that all codes have been pushed.
