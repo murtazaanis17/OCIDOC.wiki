@@ -1280,3 +1280,6 @@ Before creating subnet, we need custom SL, gateway and route table
 
 <img width="1205" height="569" alt="image" src="https://github.com/user-attachments/assets/482e49a1-f3b2-4cc7-b2fa-cc629d083bec" />
 
+4. Finally, first private subnet of spoke VCN has been created
+
+<img width="1204" height="570" alt="image" src="https://github.com/user-attachments/assets/6a1488f5-d66a-483a-bba6-c704d9d141ba" />
