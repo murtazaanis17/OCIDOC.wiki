@@ -1263,16 +1263,20 @@ style='mso-spacerun:yes'>                           �
 
 ## Implementation
 
-VCN has been created successfully
+1. VCN has been created successfully
 
 <img width="1216" height="580" alt="image" src="https://github.com/user-attachments/assets/a31ba553-b5b3-4565-9011-00bc5277e63a" />
 
 Before creating subnet, we need custom SL, gateway and route table
 
-custom SL has been created
+2. custom SL has been created
 
 <img width="1183" height="572" alt="image" src="https://github.com/user-attachments/assets/ac680ab1-6704-4e66-b361-1be69fa3985f" />
 
 
 <img width="1288" height="576" alt="image" src="https://github.com/user-attachments/assets/0e2a2098-2cd7-408d-ae59-56a2a49db89c" />
+
+3. custom RT has been created
+
+<img width="1205" height="569" alt="image" src="https://github.com/user-attachments/assets/482e49a1-f3b2-4cc7-b2fa-cc629d083bec" />
 
