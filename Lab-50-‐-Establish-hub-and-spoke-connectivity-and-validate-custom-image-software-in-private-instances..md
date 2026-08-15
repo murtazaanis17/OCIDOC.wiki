@@ -63,6 +63,9 @@ Go to vcn >> spoke vcn >> subnets >> app private subnet >> app route table >> ro
 
 <img width="1524" height="519" alt="image" src="https://github.com/user-attachments/assets/d5e3669c-cccd-4bc5-ba8a-6490a42ceb77" />
 
+2. now we need to allow incoming traffic into the spoke private subnet.
+
+<img width="1528" height="779" alt="image" src="https://github.com/user-attachments/assets/61e264a4-1da3-4d4e-9d56-9c4f7ac874aa" />
 
 
 
