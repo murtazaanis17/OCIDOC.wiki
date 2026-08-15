@@ -67,6 +67,12 @@ Go to vcn >> spoke vcn >> subnets >> app private subnet >> app route table >> ro
 
 <img width="1528" height="779" alt="image" src="https://github.com/user-attachments/assets/61e264a4-1da3-4d4e-9d56-9c4f7ac874aa" />
 
+## Validate connectivity
+
+1. Login to bastion server and then try to ping and telnet spoke_vm 
+
+
+
 
 
 
