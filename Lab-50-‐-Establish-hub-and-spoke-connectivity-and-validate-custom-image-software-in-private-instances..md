@@ -57,6 +57,11 @@ Go to vcn >> spoke vcn >> subnets >> app private subnet >> app route table >> ro
 <img width="1533" height="709" alt="image" src="https://github.com/user-attachments/assets/2c6512b7-9bd2-4e75-aa69-c26e22728b18" />
 
 
+## Add security list rules
+
+1. First we need to allow outgoing traffic towards spoke private subnet.
+
+<img width="1524" height="519" alt="image" src="https://github.com/user-attachments/assets/d5e3669c-cccd-4bc5-ba8a-6490a42ceb77" />
 
 
 
