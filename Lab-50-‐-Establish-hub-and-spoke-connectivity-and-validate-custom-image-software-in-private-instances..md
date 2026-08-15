@@ -86,7 +86,9 @@ Ping and telnet both are working.
 We have logged in to the spoke vm and now we will verify if the security software are present or not
 
 
+<img width="835" height="233" alt="image" src="https://github.com/user-attachments/assets/cc171f11-5139-4d99-b7bf-dc0f49c2751a" />
 
+As we checked, this vm is provisioned using a hardened image.
 
 
 
