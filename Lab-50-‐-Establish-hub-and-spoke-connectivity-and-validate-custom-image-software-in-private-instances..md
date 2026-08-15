@@ -35,7 +35,27 @@ As we can see, a private subnet VM has been created which has custom image that 
 <img width="1543" height="767" alt="image" src="https://github.com/user-attachments/assets/71fd9a85-c4e3-4e0d-9a26-f1444d1b4d85" />
 
 
-## 
+## Create route table rules
+
+1. First we will create a route rule under the public subnet of bastion server. Go to vcn >> hub vcn >> subnets >> public subnet >> hub route table >> route rules >> add route rules
+
+<img width="1868" height="782" alt="image" src="https://github.com/user-attachments/assets/0763de50-4b9d-40c4-b876-93b57bc25fe9" />
+
+.
+
+<img width="1545" height="771" alt="image" src="https://github.com/user-attachments/assets/91b6136e-f355-43a6-bd8f-c5c0fe337d42" />
+
+
+2. Next, we will add the reverse routing as well and create a route rule in spoke app subnet to route the traffic towards hub public subnet.
+Go to vcn >> spoke vcn >> subnets >> app private subnet >> app route table >> route rules >> add route rules
+
+
+<img width="1856" height="763" alt="image" src="https://github.com/user-attachments/assets/eb8f5f87-fcaa-4a2f-98a1-f593a67c72b4" />
+
+.
+
+<img width="1533" height="709" alt="image" src="https://github.com/user-attachments/assets/2c6512b7-9bd2-4e75-aa69-c26e22728b18" />
+
 
 
 
