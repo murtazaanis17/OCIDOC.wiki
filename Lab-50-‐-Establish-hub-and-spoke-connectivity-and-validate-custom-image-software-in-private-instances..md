@@ -1,4 +1,4 @@
-**Objective -** In this lab we are going to provision an instance under a private subnet, which will have a custom image and then establish the connectivity between hub and spoke instances with the help of DRG (Dynamic Routing Gateway).
+**Objective -** In this lab we are going to provision an instance under a private subnet, which will have a custom image and then establish the connectivity between hub bastion server and spoke VM using DRG (Dynamic Routing Gateway).
 
 ## Create an instance with a custom image
 
