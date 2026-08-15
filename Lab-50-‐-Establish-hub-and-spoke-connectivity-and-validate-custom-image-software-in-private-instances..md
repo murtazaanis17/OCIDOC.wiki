@@ -75,6 +75,16 @@ Go to vcn >> spoke vcn >> subnets >> app private subnet >> app route table >> ro
 
 2. Now we will try to telnet spoke_vm
 
+<img width="823" height="180" alt="image" src="https://github.com/user-attachments/assets/f8f6b3c3-e6a8-418b-b08a-adabdeb10a85" />
+
+Ping and telnet both are working.
+
+## Login to spoke_vm using jump/bastion server
+
+<img width="822" height="262" alt="image" src="https://github.com/user-attachments/assets/0e2a6117-f0c8-4125-9b92-58cb058ee907" />
+
+We have logged in to the spoke vm and now we will verify if the security software are present or not
+
 
 
 
