@@ -34,3 +34,16 @@ This provides a more secure and manageable method of resource-to-resource access
 
 <img width="1290" height="722" alt="image" src="https://github.com/user-attachments/assets/76d0da3c-2fdb-4a6c-97a1-27bad1896308" />
 
+## How to configure Dynamic Group
+
+1. Go to Profile >> Identity domain : Default >> Dynamic groups >> Create dynamic group
+
+<img width="1223" height="598" alt="image" src="https://github.com/user-attachments/assets/5b0a6a7f-f5c1-44d8-aa57-b2cf91e1093a" />
+
+2. Give name and description of dynamic group then create matching rule
+
+<img width="1480" height="605" alt="image" src="https://github.com/user-attachments/assets/d4274f9e-6c29-4f77-9db7-9b2f53a73b30" />
+
+3. Click on Create
+
+
