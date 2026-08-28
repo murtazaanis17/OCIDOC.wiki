@@ -30,3 +30,7 @@ This provides a more secure and manageable method of resource-to-resource access
 
 <img width="666" height="244" alt="image" src="https://github.com/user-attachments/assets/8b0851fe-b9e9-4b54-8a18-4a31f10b57ba" />
 
+## How does a Dynamic Group work
+
+<img width="1290" height="722" alt="image" src="https://github.com/user-attachments/assets/76d0da3c-2fdb-4a6c-97a1-27bad1896308" />
+
