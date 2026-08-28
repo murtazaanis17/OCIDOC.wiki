@@ -1,0 +1,32 @@
+## What is a Dynamic Group?
+
+A Dynamic Group in Oracle Cloud Infrastructure (OCI) is an IAM feature used to group OCI resources instead of human users.
+
+Resources such as Compute instances can become members of a Dynamic Group automatically when they satisfy the matching rules defined for that group.
+
+Dynamic Groups are commonly used with resource principals or instance principals so that OCI resources can authenticate and access other OCI services without requiring a user's credentials or API private key to be stored on the resource.
+
+## Why do we need Dynamic Groups?
+
+Normally, OCI users are placed into IAM groups and permissions are assigned through IAM policies:
+
+User → IAM Group → IAM Policy → OCI Resource
+
+However, sometimes an OCI resource itself needs to communicate with another OCI service.
+
+For example:
+
+Compute Instance → Object Storage
+
+An application running on a Compute instance may need to upload or download objects from an Object Storage bucket.
+
+Instead of storing a user's OCI credentials on the instance, we can use:
+
+<img width="137" height="188" alt="image" src="https://github.com/user-attachments/assets/80458186-8db2-40f0-becc-c161ccf66b2b" />
+
+This provides a more secure and manageable method of resource-to-resource access.
+
+## Dynamic Group vs IAM Group
+
+<img width="666" height="244" alt="image" src="https://github.com/user-attachments/assets/8b0851fe-b9e9-4b54-8a18-4a31f10b57ba" />
+
