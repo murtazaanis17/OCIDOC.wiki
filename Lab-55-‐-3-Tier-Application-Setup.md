@@ -34,4 +34,14 @@ The architecture will be extended into a three-tier setup consisting of Web, App
 
 5. Since there is an error reaching the site. we will troubleshoot the problem
 
+i) ensure internet gateway is there and added in the route table of public subnet (Already present)
+ii) Add the port 80 to the ingress of SL of public subnet (Added the rule)
+iii) Check the OS level firewall status as well (Disabled the OS firewall)
+
+6. Now again we will try to open it
+
+<img width="1526" height="725" alt="image" src="https://github.com/user-attachments/assets/c8a01b17-88d8-4022-9a9c-cde515d55bee" />
+
+**As we can we are successfully able to setup and run the single tier application**
+
 
