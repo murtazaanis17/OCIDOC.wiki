@@ -48,7 +48,39 @@ iii) Check the OS level firewall status as well (Disabled the OS firewall)
 
 # Phase 2 - Three tier application
 
-## Steps to set up Three-Tier Application
 
 Structure should be like this
+
+<img width="1292" height="722" alt="image" src="https://github.com/user-attachments/assets/bec5da08-28b1-4ba7-97b0-77dce1f45ee3" />
+
+Follow the below steps
+
+## Subnet creation
+
+1. Private subnet
+
+a) custom SL of pvt subnet
+
+<img width="815" height="600" alt="image" src="https://github.com/user-attachments/assets/fda64bfd-06bd-4346-a91c-221fd3d4fc31" />
+
+b) custom RT of pvt subnet
+
+<img width="849" height="598" alt="image" src="https://github.com/user-attachments/assets/7d456331-f781-43e0-9f65-325c2c755cbb" />
+
+c) Snap of private subnet
+
+<img width="797" height="565" alt="image" src="https://github.com/user-attachments/assets/e356beaa-4f7a-4259-9354-d68651f8783e" />
+
+2. Public subnet
+
+a) custom SL of pub subnet
+
+<img width="634" height="446" alt="image" src="https://github.com/user-attachments/assets/e128039e-60de-4d60-8dcc-4d02f5fa3176" />
+
+b) custom RT of pub subnet
+
+<img width="685" height="415" alt="image" src="https://github.com/user-attachments/assets/bc7d62ad-a2cc-4552-ba46-6ea7eb7ea231" />
+
+c) Snap of public subnet
+
 
