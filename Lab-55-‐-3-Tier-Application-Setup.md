@@ -71,6 +71,8 @@ c) Snap of private subnet
 
 <img width="797" height="565" alt="image" src="https://github.com/user-attachments/assets/e356beaa-4f7a-4259-9354-d68651f8783e" />
 
+.
+
 2. Public subnet
 
 a) custom SL of pub subnet
@@ -82,5 +84,23 @@ b) custom RT of pub subnet
 <img width="685" height="415" alt="image" src="https://github.com/user-attachments/assets/bc7d62ad-a2cc-4552-ba46-6ea7eb7ea231" />
 
 c) Snap of public subnet
+
+<img width="1204" height="534" alt="image" src="https://github.com/user-attachments/assets/d3ad9810-d8a6-49fa-819c-f67dc263424f" />
+
+.
+
+3. Database Subnet
+
+a) custom SL of DB subnet
+
+<img width="906" height="611" alt="image" src="https://github.com/user-attachments/assets/0d994ab2-ded5-4639-98b5-2d90cd2a87ef" />
+
+b) custom RT of DB subnet
+
+<img width="1009" height="604" alt="image" src="https://github.com/user-attachments/assets/31265306-4c0b-4697-9018-1234a9eeca0a" />
+
+c) Snap of DB subnet
+
+
 
 
