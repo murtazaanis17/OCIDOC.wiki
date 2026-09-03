@@ -14,3 +14,24 @@ The architecture will be extended into a three-tier setup consisting of Web, App
 
 **Objective:** The main objective of this lab is to understand how an application can be moved from a simple publicly accessible deployment to a more secure and scalable multi-tier architecture where backend resources remain private.
 
+## Steps to set up Single-Tier Application
+
+1. Provision an instance and login to the server
+
+<img width="655" height="170" alt="image" src="https://github.com/user-attachments/assets/a46daf74-bec3-4e39-a5b2-99083143ae6b" />
+
+2. First we need to ensure that apache software is installed.
+
+<img width="657" height="366" alt="image" src="https://github.com/user-attachments/assets/e7fb4c8f-da71-4573-b934-12301ae1686f" />
+
+3. Next, go to the location where application code will be added and then paste the code
+
+<img width="659" height="145" alt="image" src="https://github.com/user-attachments/assets/51b2bbfb-4184-45c7-972e-968265396a9a" />
+
+4. Now we will have to use the public ip of instance to open the application on browser
+
+<img width="1138" height="593" alt="image" src="https://github.com/user-attachments/assets/209e2e63-7999-4b5a-8043-fd6f0a27be24" />
+
+5. Since there is an error reaching the site. we will troubleshoot the problem
+
+
