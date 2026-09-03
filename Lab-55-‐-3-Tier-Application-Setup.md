@@ -14,6 +14,8 @@ The architecture will be extended into a three-tier setup consisting of Web, App
 
 **Objective:** The main objective of this lab is to understand how an application can be moved from a simple publicly accessible deployment to a more secure and scalable multi-tier architecture where backend resources remain private.
 
+# Phase 1 - Single-Tier Application
+
 ## Steps to set up Single-Tier Application
 
 1. Provision an instance and login to the server
@@ -44,4 +46,9 @@ iii) Check the OS level firewall status as well (Disabled the OS firewall)
 
 **As we can we are successfully able to setup and run the single tier application**
 
+# Phase 2 - Three tier application
+
+## Steps to set up Three-Tier Application
+
+Structure should be like this
 
