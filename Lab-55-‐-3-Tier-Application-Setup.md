@@ -101,6 +101,7 @@ b) custom RT of DB subnet
 
 c) Snap of DB subnet
 
+<img width="938" height="621" alt="image" src="https://github.com/user-attachments/assets/5aace449-4f7b-4d02-b3cc-4c2ccb2c05e1" />
 
 
 
