@@ -103,5 +103,67 @@ c) Snap of DB subnet
 
 <img width="938" height="621" alt="image" src="https://github.com/user-attachments/assets/5aace449-4f7b-4d02-b3cc-4c2ccb2c05e1" />
 
+## Prepare the server to host application
+
+1. Login to the bastion server >> jump to private server >> run the httpd software >> insert the application code
+
+<img width="662" height="266" alt="image" src="https://github.com/user-attachments/assets/238d431d-ffef-4462-be0c-f3ee2e22d1d5" />
+
+.
+
+<img width="653" height="404" alt="image" src="https://github.com/user-attachments/assets/d4cb4f54-1683-4c98-ad80-a22a8bb3fad3" />
+
+.
+
+<img width="656" height="154" alt="image" src="https://github.com/user-attachments/assets/3bdefc6c-0924-458e-b9fe-26996e283ab0" />
+
+
+## Setup the 3rd tier - Load Balancer
+
+1. Go to Networking >> Loan Balancer >> Create load balancer
+
+<img width="1033" height="440" alt="image" src="https://github.com/user-attachments/assets/c9e1974c-80df-4104-94ab-4fdc830601d2" />
+
+Enter the information below
+
+LB name - itsm_lb
+Choose visibility type - Public
+Assign a public IP address - Ephemeral
+Choose Networking - vcn = apple network, subnet = apple pub subnet
+Bandwidth = min 10 and max 100
+
+**Click on Next - Choose backends**
+
+Specify a load balancing policy - Weighted round robin
+Select backend servers - apple private instance
+Specify health check policy -  protocol = tcp and rest as it is
+Backend set - give it a name = apple_app_backend_set
+Security List - configure manually
+Session persistence - disable for now
+
+**Click on Next - Listener**
+
+Give the name of listener
+Advanced SSL - as it is
+Timeout - as it is
+
+**Click on Next - Manage logging**
+
+Error logs - enable
+Access logs - enable
+Request ID - as it is
+
+Review and submit
+
+<img width="1460" height="607" alt="image" src="https://github.com/user-attachments/assets/fb0dc398-f8a0-4d88-b2c4-daa8b15ac10e" />
+
+.
+
+<img width="1231" height="626" alt="image" src="https://github.com/user-attachments/assets/636787e8-6e31-4ae1-bb3e-2e5657597863" />
+
+
+
+
+
 
 
