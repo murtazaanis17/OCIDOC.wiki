@@ -155,14 +155,28 @@ Request ID - as it is
 
 Review and submit
 
-<img width="1460" height="607" alt="image" src="https://github.com/user-attachments/assets/fb0dc398-f8a0-4d88-b2c4-daa8b15ac10e" />
+<img width="1231" height="627" alt="image" src="https://github.com/user-attachments/assets/f72806bb-7031-4968-917e-d7e44c481ba4" />
 
-.
+As we see the health status shows critical so we will start troubleshooting
 
-<img width="1231" height="626" alt="image" src="https://github.com/user-attachments/assets/636787e8-6e31-4ae1-bb3e-2e5657597863" />
+i) we need to check the public subnet gateway - IG is missing so we added the route rule 
+ii) Now check the public subnet SL - Ingress is missing so we added the open source CIDR, TCP and Port 80
 
+Try to load the website
 
+<img width="1274" height="400" alt="image" src="https://github.com/user-attachments/assets/d12c806d-cf94-415d-9fda-57403a058d95" />
 
+Now again we need to troubleshoot
+
+iii) We need to add egress rule in pub subnet (traffic towards the pvt subnet)
+iv) We need to add ingress rule in pvt subnet (traffic coming from pub subnet)
+v) we also need to check OS firewall - disable it
+
+As we can see, LB health is ok
+
+<img width="1216" height="593" alt="image" src="https://github.com/user-attachments/assets/cda54805-cdf2-4b72-8450-14d453ca995e" />
+
+<img width="1235" height="646" alt="image" src="https://github.com/user-attachments/assets/7d8c9be9-590c-4c55-9280-23eeef753262" />
 
 
 
