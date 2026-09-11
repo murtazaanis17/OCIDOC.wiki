@@ -60,3 +60,6 @@ The exact return rule depends on the traffic flow and ports involved.
 
 <img width="727" height="397" alt="image" src="https://github.com/user-attachments/assets/933b8491-94f8-48c9-955f-3d4d241f5b92" />
 
+
+# Stateful vs Stateless rule testing
+
