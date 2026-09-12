@@ -63,3 +63,10 @@ The exact return rule depends on the traffic flow and ports involved.
 
 # Stateful vs Stateless rule testing
 
+**Objective -** In this lab we are going to ping spoke instance from bastion server an will test the stateful and stateless security rule one by one.
+
+## Stateful Security Rule
+
+1. Login to bastion server
+
+
