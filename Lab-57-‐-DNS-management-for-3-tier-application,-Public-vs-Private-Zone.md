@@ -143,3 +143,16 @@ For example:
 
 <img width="296" height="214" alt="image" src="https://github.com/user-attachments/assets/0ba4b992-a8d0-44e2-9615-bc671c2adfc9" />
 
+# DNS Configuration Lab
+
+Below is a demonstration of how DNS setup is done for any application or website
+
+1. As we can see that our itsm tool is running on load balancer's public ip. 
+
+<img width="1079" height="647" alt="image" src="https://github.com/user-attachments/assets/4d7f8bf8-325f-4a1b-b4e5-a7aabf21abbb" />
+
+2. First go to godaddy or any other DNS management vendor and buy a domain name
+
+
+
+
