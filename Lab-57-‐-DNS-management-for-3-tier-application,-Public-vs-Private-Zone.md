@@ -151,7 +151,46 @@ Below is a demonstration of how DNS setup is done for any application or website
 
 <img width="1079" height="647" alt="image" src="https://github.com/user-attachments/assets/4d7f8bf8-325f-4a1b-b4e5-a7aabf21abbb" />
 
-2. First go to godaddy or any other DNS management vendor and buy a domain name
+2. First, go to GoDaddy or any other DNS management vendor and buy a domain name
+
+<img width="1224" height="570" alt="image" src="https://github.com/user-attachments/assets/6f8eadba-0132-44ac-8074-6a48a6034dbe" />
+
+3. Now we to map our load balancer ip with a name. Go to DNS management
+
+<img width="1342" height="610" alt="image" src="https://github.com/user-attachments/assets/61bd9f68-e5d6-459c-bf52-e6cf0bcc3878" />
+
+## Create a 'A' NAME Record in GoDaddy
+
+1. Go to a little down and click on add record
+
+<img width="1363" height="627" alt="image" src="https://github.com/user-attachments/assets/44bc6ebb-0244-44e6-8863-c0e92e16b1a3" />
+
+2. Type keep it 'A', enter the name which you want to give to your site and enter the ip address and hit save
+
+<img width="1318" height="321" alt="image" src="https://github.com/user-attachments/assets/f708bfe1-bcff-4168-95ec-ea6e8101e8e4" />
+
+<img width="1041" height="42" alt="image" src="https://github.com/user-attachments/assets/58b640ba-d8c6-4ba5-bfe9-827308bcf40a" />
+
+3. Now we will try to access the site with the name which we added in the record
+
+<img width="1196" height="654" alt="image" src="https://github.com/user-attachments/assets/85cca169-b920-4aff-b508-ad3487667aad" />
+
+4. Also we can see the DNS resolution using CLI.
+
+<img width="658" height="194" alt="image" src="https://github.com/user-attachments/assets/fd2f06f1-de82-4e78-b1f0-10f84afdf9e2" />
+
+<img width="657" height="90" alt="image" src="https://github.com/user-attachments/assets/abbcdc1d-5156-4595-a9af-9cd3ead8ca05" />
+
+## Create a CNAME Record in GoDaddy
+
+1. Again go to DNS management page and click on Add new record. Select type CNAME and give name which you want to add before the domain name.
+
+<img width="1254" height="63" alt="image" src="https://github.com/user-attachments/assets/80597623-6859-4d57-a9c1-25e072bc22ca" />
+
+2. Now we will use this site to access our itsm tool - newticket.tickettool.murtazaanis.online
+
+This is not working for now
+
 
 
 
