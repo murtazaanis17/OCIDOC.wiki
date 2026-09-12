@@ -64,3 +64,54 @@ Records:
 www.example.com   ->   A    ->   129.x.x.x
 
 api.example.com   ->   A    ->  129.x.x.x
+
+## 4. Public DNS Zone
+
+A Public DNS Zone contains DNS records that can be resolved through the public DNS system.
+
+For example:
+
+www.example.com
+        ->
+Public DNS
+        ->
+Public Load Balancer IP
+        ->
+OCI Application
+
+Suppose your OCI Load Balancer has:
+
+Public IP: 129.146.10.20
+
+You could create:
+
+Zone:
+example.com
+
+Record:
+
+Name: www
+
+Type: A
+
+Address: 129.146.10.20
+
+Now:
+
+www.example.com
+        ->
+129.146.10.20
+
+Users on the internet can resolve the DNS name.
+
+**Typical 3-tier use**
+
+<img width="196" height="366" alt="image" src="https://github.com/user-attachments/assets/79a89662-11b4-41bb-af51-c9f84662bf9b" />
+
+Notice something important:
+
+We normally don't expose the application and database tiers through public DNS just because they need names.
+
+Those are internal components.
+
+That's where Private DNS comes in.
