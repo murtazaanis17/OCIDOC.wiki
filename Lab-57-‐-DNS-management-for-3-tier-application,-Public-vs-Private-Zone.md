@@ -1,1 +1,66 @@
-Hi
+## 1. What is DNS
+
+DNS (Domain Name System) converts a human-readable name into an IP address.
+
+Instead of an application or user remembering:
+
+10.0.1.25
+
+they can use:
+
+app.example.com
+
+DNS resolves:
+
+app.example.com
+       ->
+    DNS lookup
+       ->
+10.0.1.25
+
+This is especially useful in cloud environments because applications should generally depend on DNS names rather than hard-coded IP addresses.
+
+## 2. DNS in a 3-tier application
+
+Consider a standard OCI 3-tier architecture:
+
+<img width="318" height="631" alt="image" src="https://github.com/user-attachments/assets/454c6553-1711-4f64-8396-1b441918a629" />
+
+There are actually two different DNS requirements here.
+
+The external user needs to reach:
+
+www.example.com
+
+But your internal application servers might need to resolve:
+
+app.internal.example.com
+db.internal.example.com
+
+This is where Public DNS Zones and Private DNS Zones become important.
+
+## 3. What is a DNS Zone?
+
+A DNS zone is a container that holds DNS records for a particular DNS namespace.
+
+Suppose you own:
+
+example.com
+
+You can have DNS records such as:
+
+www.example.com       -> Public Load Balancer IP
+
+api.example.com       -> Public endpoint
+
+The zone contains records that tell DNS how those names should resolve.
+
+For example:
+
+Zone: example.com
+
+Records:
+
+www.example.com   ->   A    ->   129.x.x.x
+
+api.example.com   ->   A    ->  129.x.x.x
