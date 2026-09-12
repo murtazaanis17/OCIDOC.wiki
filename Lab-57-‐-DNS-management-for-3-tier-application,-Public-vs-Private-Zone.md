@@ -115,3 +115,31 @@ We normally don't expose the application and database tiers through public DNS j
 Those are internal components.
 
 That's where Private DNS comes in.
+
+## 5. Private DNS Zone
+
+A Private DNS Zone provides DNS resolution within authorized private networks, such as VCNs associated with the appropriate private DNS view.
+
+For example:
+
+app.internal.example.com
+        ->
+10.0.1.20
+
+
+db.internal.example.com
+        ->
+10.0.1.30
+
+These records are intended for your private environment rather than general internet resolution.
+
+Architecture:
+
+<img width="298" height="255" alt="image" src="https://github.com/user-attachments/assets/db3f995a-7e88-4c6e-b084-800f307bb390" />
+
+Your internal resources can use DNS names rather than remembering private IP addresses.
+
+For example:
+
+<img width="296" height="214" alt="image" src="https://github.com/user-attachments/assets/0ba4b992-a8d0-44e2-9615-bc671c2adfc9" />
+
