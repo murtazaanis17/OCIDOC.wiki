@@ -187,10 +187,11 @@ Below is a demonstration of how DNS setup is done for any application or website
 
 <img width="1254" height="63" alt="image" src="https://github.com/user-attachments/assets/80597623-6859-4d57-a9c1-25e072bc22ca" />
 
-2. Now we will use this site to access our itsm tool - newticket.tickettool.murtazaanis.online
+2. verify the CNAME using CLI
 
-This is not working for now
+<img width="654" height="167" alt="image" src="https://github.com/user-attachments/assets/600e4fd5-b4c0-458d-bfe7-1f8e7cf1860e" />
 
+3. Now we will use this site to access our itsm tool - newticket.murtazaanis.online
 
 
 
