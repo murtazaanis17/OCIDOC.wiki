@@ -69,4 +69,42 @@ The exact return rule depends on the traffic flow and ports involved.
 
 1. Login to bastion server
 
+<img width="652" height="194" alt="image" src="https://github.com/user-attachments/assets/ceda24e4-234c-4873-80d0-d6de06b10724" />
+
+2. Now to ping the spoke instance, we need one egress rule in hub subnet to allow outgoing traffic towards spoke subnet. and one another rule in spoke subnet to allow incoming traffic from hub subnet
+
+<img width="1223" height="338" alt="image" src="https://github.com/user-attachments/assets/847fca3f-7ebe-4c35-a3e1-f64c3be7908b" />
+
+<img width="1270" height="498" alt="image" src="https://github.com/user-attachments/assets/852a0240-1d02-476f-a8a9-317318ce11a3" />
+
+3. Now will ping the spoke instance
+
+```
+ping 10.0.1.33
+```
+
+<img width="649" height="104" alt="image" src="https://github.com/user-attachments/assets/6888cd8e-3237-42e9-ad70-b71eeead2b14" />
+
+As we can see with the stateful rules we were able to ping the spoke instance.
+
+## Stateless Security Rule
+
+1. We will add the stateless ingress rule in spoke private subnet and will try to ping 
+
+<img width="1194" height="502" alt="image" src="https://github.com/user-attachments/assets/e7c4e3a1-b694-4342-88cb-b73c4857c3b3" />
+
+<img width="650" height="160" alt="image" src="https://github.com/user-attachments/assets/7dc2e79e-8ca6-4f11-83b5-5f6b141fc4e1" />
+
+2. As we can see, ping is not working anymore
+
+Now we will add the egress rule as well with this values
+
+<img width="1500" height="515" alt="image" src="https://github.com/user-attachments/assets/1b286a96-e6da-47f2-93be-b1c598ad0d35" />
+
+3. Now try to ping the spoke instance
+
+<img width="566" height="146" alt="image" src="https://github.com/user-attachments/assets/9ca16ed1-7407-4d1e-912b-fd889875dc84" />
+
+As we can see, As soon as the return stateless rule is added. Ping has started working.
+
 
