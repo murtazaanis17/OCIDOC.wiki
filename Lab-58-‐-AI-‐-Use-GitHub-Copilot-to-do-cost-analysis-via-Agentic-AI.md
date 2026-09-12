@@ -41,3 +41,28 @@ Below are the snaps of task performed by the agent.
 .
 
 <img width="1507" height="696" alt="image" src="https://github.com/user-attachments/assets/9ba8f47a-ce4d-4006-898e-9befd75f9935" />
+
+
+# Task 2 : Review compartments
+
+Below are the snaps of task performed by the agent.
+
+<img width="1535" height="757" alt="image" src="https://github.com/user-attachments/assets/4946ce76-f7ab-4e7e-a365-e925edf31c1d" />
+
+.
+
+<img width="1534" height="760" alt="image" src="https://github.com/user-attachments/assets/47bc1d44-05f8-43fc-bfee-31af450ec299" />
+
+.
+
+<img width="1509" height="714" alt="image" src="https://github.com/user-attachments/assets/7fd21d3e-b4ff-48b7-a782-d48bdf0d0491" />
+
+.
+
+<img width="1526" height="764" alt="image" src="https://github.com/user-attachments/assets/e8d947c6-642e-4665-b960-3780dd6ec5ee" />
+
+.
+
+<img width="1498" height="692" alt="image" src="https://github.com/user-attachments/assets/c140025a-f5a2-4cb0-a327-5294aad1a99b" />
+
+
