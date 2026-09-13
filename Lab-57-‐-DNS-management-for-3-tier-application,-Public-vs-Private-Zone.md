@@ -193,6 +193,7 @@ Below is a demonstration of how DNS setup is done for any application or website
 
 3. Now we will use this site to access our itsm tool - newticket.murtazaanis.online
 
+<img width="1134" height="702" alt="image" src="https://github.com/user-attachments/assets/f6c6c53a-5a90-4020-ab70-bbcd7c0d8a47" />
 
 
 
