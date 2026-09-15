@@ -75,5 +75,33 @@ This provides a more secure and manageable method of resource-to-resource access
 ```
 bash -c "$(curl -L https://raw.githubusercontent.com/oracle/oci-cli/master/scripts/install/install.sh)"
 ```
+Keep all the selection default while installation
 
+<img width="654" height="410" alt="image" src="https://github.com/user-attachments/assets/70bdf3c2-a74c-4043-b0e7-bbecaa60f994" />
+
+3. Now will test instance principal authentication
+
+```
+oci os ns get --auth instance_principal
+```
+
+<img width="660" height="97" alt="image" src="https://github.com/user-attachments/assets/b71d0580-aca9-4c7c-9123-d9c965436bfe" />
+
+it proves that the Compute instance can authenticate to OCI using its Instance Principal.
+
+## Test Object Storage access
+
+1. Next we will try to look for existing files in our object storage
+
+```
+oci os object list --bucket-name "test_bucket" --auth instance_principal --region us-ashburn-1
+```
+
+<img width="648" height="321" alt="image" src="https://github.com/user-attachments/assets/431c0822-75bb-43f3-b330-ec4538d18a63" />
+
+2. As we can see that output confirms that the Compute instance successfully accessed the private Object Storage bucket using Instance Principal authentication.
+
+**What we have successfully demonstrated**
+
+<img width="397" height="315" alt="image" src="https://github.com/user-attachments/assets/99061925-38c2-4ae2-90b0-abf8facff4c8" />
 
