@@ -42,10 +42,13 @@ This provides a more secure and manageable method of resource-to-resource access
 
 2. Give name and description of dynamic group then create matching rule
 
-<img width="1480" height="605" alt="image" src="https://github.com/user-attachments/assets/d4274f9e-6c29-4f77-9db7-9b2f53a73b30" />
+<img width="1521" height="551" alt="image" src="https://github.com/user-attachments/assets/d160c2f4-a730-4f93-abfa-86b92df04e75" />
+
+<img width="1464" height="499" alt="image" src="https://github.com/user-attachments/assets/2fe9b4d4-9d1d-4e9f-997b-191890d88011" />
 
 3. Click on Create
 
+<img width="1226" height="422" alt="image" src="https://github.com/user-attachments/assets/2c2f77d0-99f0-48f3-8506-b48649221202" />
 
 
 
