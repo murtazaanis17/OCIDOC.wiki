@@ -105,3 +105,32 @@ oci os object list --bucket-name "test_bucket" --auth instance_principal --regio
 
 <img width="397" height="315" alt="image" src="https://github.com/user-attachments/assets/99061925-38c2-4ae2-90b0-abf8facff4c8" />
 
+**One more useful test**
+
+3. we can now test actual object download, not just listing objects.
+
+The object name contains spaces, so we'll use quotes.
+
+Run:
+
+```
+oci os object get \
+  --bucket-name "test_bucket" \
+  --name "ChatGPT Image Sep 13, 2026, 06_54_34 AM.png" \
+  --file /tmp/test_download.png \
+  --auth instance_principal \
+  --region us-ashburn-1
+```
+
+<img width="604" height="138" alt="image" src="https://github.com/user-attachments/assets/9928983a-08ae-4b1f-940a-01e48ee609ac" />
+
+
+next, check
+
+```
+ls -lh /tmp/test_download.png
+```
+
+<img width="642" height="165" alt="image" src="https://github.com/user-attachments/assets/4fb6ac91-47f6-4137-b6c4-295272a217ea" />
+
+we've demonstrated that the instance can actually read/download an object from a private Object Storage bucket using Instance Principal through a Dynamic Group.
