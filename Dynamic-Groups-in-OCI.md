@@ -1,3 +1,5 @@
+# Dynamic Group
+
 ## What is a Dynamic Group?
 
 A Dynamic Group in Oracle Cloud Infrastructure (OCI) is an IAM feature used to group OCI resources instead of human users.
@@ -34,7 +36,9 @@ This provides a more secure and manageable method of resource-to-resource access
 
 <img width="1290" height="722" alt="image" src="https://github.com/user-attachments/assets/76d0da3c-2fdb-4a6c-97a1-27bad1896308" />
 
-## How to configure Dynamic Group
+# How to configure Dynamic Group
+
+## How to Create Dynamic Group 
 
 1. Go to Profile >> Identity domain : Default >> Dynamic groups >> Create dynamic group
 
@@ -50,5 +54,26 @@ This provides a more secure and manageable method of resource-to-resource access
 
 <img width="1226" height="422" alt="image" src="https://github.com/user-attachments/assets/2c2f77d0-99f0-48f3-8506-b48649221202" />
 
+## Add IAM Policy
+
+1. Go to Identity & Security >> Policies >> Create policy
+
+<img width="1130" height="518" alt="image" src="https://github.com/user-attachments/assets/18fb280e-2250-4a05-9edc-d2cd3cbbae10" />
+
+2. Give the policy statement and hit create
+
+<img width="1242" height="531" alt="image" src="https://github.com/user-attachments/assets/269b7307-7221-4b5c-b987-e65b7ba4dd82" />
+
+## Testing Instance Principal Authentication
+
+1. Login to the apple instance using puTTY - First hub server then jump to spoke server
+
+<img width="621" height="208" alt="image" src="https://github.com/user-attachments/assets/34175c84-af3b-42ac-8882-dc4465c366fe" />
+
+2. Install the OCI CLI first
+
+```
+bash -c "$(curl -L https://raw.githubusercontent.com/oracle/oci-cli/master/scripts/install/install.sh)"
+```
 
 
