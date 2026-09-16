@@ -35,3 +35,19 @@ OCI Object Storage can be used as the remote location for Terraform state.
 - Imagine you're working in a team. Each developer will have their own terraform.tfstate file. Now Terraform doesn't have one common source of truth.
 
 But with remote state, Everyone works against the same state.
+
+# Configure Remote tfstate
+
+**Objective **- The objective of this lab is to configure a remote Terraform backend using OCI Object Storage. By migrating the local terraform.tfstate file to a centralized remote location, you will ensure state consistency and enable multiple developers to work collaboratively on the same infrastructure code.
+
+## Stage 1 — Prepare the new compartment & Bucket
+
+<img width="1202" height="418" alt="image" src="https://github.com/user-attachments/assets/f8e677e6-d0ab-4ab2-b7a1-7e37a71780e3" />
+
+.
+
+<img width="1231" height="192" alt="image" src="https://github.com/user-attachments/assets/71ce947d-5c1c-4299-bda4-e1f7d313e5c2" />
+
+## Stage 2 — Configure OCI Authentication
+
+3.1 Check
