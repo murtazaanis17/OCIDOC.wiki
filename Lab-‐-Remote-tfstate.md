@@ -50,7 +50,7 @@ But with remote state, Everyone works against the same state.
 
 ## Stage 2 — Configure OCI Authentication
 
-2.1 Check whether OCI CLI is configured, Go to OCI Code Editor and run these commands
+2.1 Check whether OCI CLI is configured. Go to OCI Code Editor and run these commands
 
 ```
 oci --version
@@ -60,6 +60,59 @@ oci iam region-subscription list
 ```
 
 <img width="651" height="214" alt="image" src="https://github.com/user-attachments/assets/45bbc0e1-6cfe-4d25-9c70-7196a83a2c15" />
+
+2.2 Test Terraform → OCI
+
+Create provider.tf file and put this in it:
+
+```
+provider "oci" {
+  region = "us-ashburn-1"
+}
+```
+
+<img width="456" height="132" alt="image" src="https://github.com/user-attachments/assets/82ee4253-5e5d-4346-85c3-e0f056e0f9f8" />
+
+then run 'terraform init'
+
+<img width="691" height="196" alt="image" src="https://github.com/user-attachments/assets/cf86bdbb-7115-4d7c-a23b-8bb99be1b12a" />
+
+Now run
+
+```
+terraform validate
+```
+
+<img width="462" height="87" alt="image" src="https://github.com/user-attachments/assets/04f57a91-f3f8-4cfc-b4fb-9aadb3c8352a" />
+
+We have successfully established:
+
+<img width="308" height="189" alt="image" src="https://github.com/user-attachments/assets/3c1d71f3-9606-463f-b728-842536f10f43" />
+
+
+## Stage 3 — Configure OCI Object Storage as Remote State
+
+3.1 We'll create a separate file: backend.tf 
+
+Put this in it:
+
+```
+terraform {
+  backend "oci" {
+    namespace   = "id1jq1p13vli"
+    bucket_name = "terraform_bucket"
+    key         = "terraform.tfstate"
+  }
+}
+```
+
+Now run terraform init
+
+<img width="455" height="173" alt="image" src="https://github.com/user-attachments/assets/9e37ea30-2b75-4ab0-86e0-4c5fb8be72d8" />
+
+3.2 First upgrade Terraform
+
+
 
 
 
