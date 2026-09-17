@@ -50,4 +50,16 @@ But with remote state, Everyone works against the same state.
 
 ## Stage 2 — Configure OCI Authentication
 
-3.1 Check
+2.1 Check whether OCI CLI is configured, Go to OCI Code Editor and run these commands
+
+```
+oci --version
+```
+```
+oci iam region-subscription list
+```
+
+<img width="651" height="214" alt="image" src="https://github.com/user-attachments/assets/45bbc0e1-6cfe-4d25-9c70-7196a83a2c15" />
+
+
+
