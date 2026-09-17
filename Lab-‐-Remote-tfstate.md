@@ -166,7 +166,8 @@ terraform {
 
 3.4 Initialize the backend
 
-run terraform init
+run terraform init -reconfigure
+
 
 <img width="679" height="198" alt="image" src="https://github.com/user-attachments/assets/bf1eef98-46db-4ead-b905-2212e3c00adb" />
 
