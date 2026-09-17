@@ -140,11 +140,37 @@ source ~/.bashrc
 ```
 which terraform
 ```
+```
+terraform version
+```
 
 <img width="458" height="94" alt="image" src="https://github.com/user-attachments/assets/2139d577-8715-45cc-8702-f8ce0bed5da6" />
 
 
+Now our environment is ready for the actual remote-state configuration.
 
+3.3 Edit the backend.tf file and put this new details into it
+
+```
+terraform {
+  backend "oci" {
+    namespace         = "id1jq1p13vli"
+    bucket            = "terraform_bucket"
+    key               = "terraform.tfstate"
+    region            = "us-ashburn-1"
+    tenancy_ocid      = "YOUR_TENANCY_OCID"
+    auth              = "InstancePrincipal"
+  }
+}
+```
+
+3.4 Initialize the backend
+
+run terraform init
+
+<img width="679" height="198" alt="image" src="https://github.com/user-attachments/assets/bf1eef98-46db-4ead-b905-2212e3c00adb" />
+
+Our OCI remote Terraform backend is now working.
 
 
 
