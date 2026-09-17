@@ -112,6 +112,38 @@ Now run terraform init
 
 3.2 First upgrade Terraform
 
+Run below commands
+
+```
+mkdir -p ~/bin
+```
+```
+cd /tmp
+```
+```
+wget https://releases.hashicorp.com/terraform/1.16.3/terraform_1.16.3_linux_arm64.zip
+```
+
+```
+unzip terraform_1.16.3_linux_arm64.zip
+```
+```
+mv terraform ~/bin/terraform
+```
+```
+echo 'export PATH="$HOME/bin:$PATH"' >> ~/.bashrc
+```
+```
+source ~/.bashrc
+```
+
+```
+which terraform
+```
+
+<img width="458" height="94" alt="image" src="https://github.com/user-attachments/assets/2139d577-8715-45cc-8702-f8ce0bed5da6" />
+
+
 
 
 
