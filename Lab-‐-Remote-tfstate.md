@@ -173,5 +173,25 @@ run terraform init -reconfigure
 
 Our OCI remote Terraform backend is now working.
 
+## Stage 4 — Create a resource and test remote tfstate
 
+We'll do this:
+
+**OCI Console**
+→ prepare the instance details/stack
+
+**Terraform**
+→ provision/manage the instance
+
+**OCI Object Storage**
+→ store terraform.tfstate remotely
+
+**Verification**
+→ prove the state exists remotely and inspect what Terraform actually stores. 
+
+4.1 Prepare the instance in OCI Console
+
+Go to Compute → Instances → Create Instance.
+
+<img width="1048" height="512" alt="image" src="https://github.com/user-attachments/assets/f81f8d9b-7497-4ba9-8564-fcebdf8ad500" />
 
