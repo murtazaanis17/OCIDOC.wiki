@@ -173,7 +173,7 @@ run terraform init -reconfigure
 
 Our OCI remote Terraform backend is now working.
 
-## Stage 4 — Create a resource and test remote tfstate
+## Stage 4 — Create a resource (instance) using terraform
 
 We'll do this:
 
@@ -195,3 +195,44 @@ Go to Compute → Instances → Create Instance.
 
 <img width="1048" height="512" alt="image" src="https://github.com/user-attachments/assets/f81f8d9b-7497-4ba9-8564-fcebdf8ad500" />
 
+4.2 upload the main.tf file in cloud editor and prepare the variable.tf, terraform.tfvars, and update provider.tf
+
+<img width="788" height="380" alt="image" src="https://github.com/user-attachments/assets/7366b2c5-68f9-4965-86fe-213f62c97512" />
+
+Our Terraform configuration is valid, and we have:
+
+backend.tf → OCI Object Storage remote backend
+provider.tf → OCI provider using Instance Principal
+variables.tf → reusable variables
+terraform.tfvars → actual environment values
+main.tf → variable-based OCI Compute instance
+
+4.3 Now run terraform plan and then terraform apply
+
+The Terraform plan is successful.
+
+<img width="803" height="229" alt="image" src="https://github.com/user-attachments/assets/99cb49f1-feaa-43d3-9bc9-1c1a44d2fe90" />
+
+**Terraform is ready to create the Compute instance while using the remote OCI Object Storage backend for state.**
+
+<img width="1181" height="378" alt="image" src="https://github.com/user-attachments/assets/17a81479-b37e-490c-85f1-757b9d2c84e5" />
+
+## Stage 5 — Verify the remote state
+
+5.1 run this command
+
+```
+oci os object list \
+  --bucket-name terraform_bucket \
+  --namespace-name id1jq1p13vli
+```
+
+<img width="530" height="293" alt="image" src="https://github.com/user-attachments/assets/c3a42d39-b878-454a-8930-5c8e980f842d" />
+
+5.2 The output confirms that OCI Object Storage now contains terraform.tfstate
+
+<img width="1194" height="381" alt="image" src="https://github.com/user-attachments/assets/7cdbec0f-4d22-4046-bf93-5bf659ebf163" />
+
+5.3 Our architecture is now:
+
+<img width="350" height="270" alt="image" src="https://github.com/user-attachments/assets/66c91a93-0c2f-442b-a7d3-05300c1c4345" />
