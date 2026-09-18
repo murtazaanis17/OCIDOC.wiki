@@ -202,9 +202,13 @@ Go to Compute → Instances → Create Instance.
 Our Terraform configuration is valid, and we have:
 
 backend.tf → OCI Object Storage remote backend
+
 provider.tf → OCI provider using Instance Principal
+
 variables.tf → reusable variables
+
 terraform.tfvars → actual environment values
+
 main.tf → variable-based OCI Compute instance
 
 4.3 Now run terraform plan and then terraform apply
