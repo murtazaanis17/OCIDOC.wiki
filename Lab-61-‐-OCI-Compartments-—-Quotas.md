@@ -69,3 +69,13 @@ A quota establishes a maximum permitted consumption boundary; it does not mean t
 ### Summary
 
 OCI Compartment Quotas are primarily used for cloud governance and resource consumption control. They allow administrators to establish compartment-level limits while IAM policies control authorization and service limits define the broader capacity available to the tenancy.
+
+## Practical Lab — Create an OCI Compartment Quota
+
+**Lab Objective** - Create a compartment quota that limits Compute OCPU consumption in a Development compartment.
+
+**Architecture**
+
+<img width="294" height="150" alt="image" src="https://github.com/user-attachments/assets/45209b70-b483-4206-9e45-55f98fef6ed4" />
+
+Step 1 - Go to 
