@@ -78,4 +78,30 @@ OCI Compartment Quotas are primarily used for cloud governance and resource cons
 
 <img width="294" height="150" alt="image" src="https://github.com/user-attachments/assets/45209b70-b483-4206-9e45-55f98fef6ed4" />
 
-Step 1 - Go to 
+Step 1 - Go to Menu >> Governance & Administration >> Quota policies >> Create Quota
+
+Give it a name and description, select compartment and enter policy
+
+<img width="898" height="589" alt="image" src="https://github.com/user-attachments/assets/98178d3c-aaad-4bbd-bebf-ba46b032bd3c" />
+
+```
+set compute-core quota standard-e5-core-count to 10 in compartment apple_compute_and_storage_compartment
+```
+Step 2 - hit create
+
+<img width="1202" height="462" alt="image" src="https://github.com/user-attachments/assets/270c323c-1f86-4cce-bd94-12d6d67c1c59" />
+
+Step 3 - Now comes the most useful part of the lab, we will test if the policy is working or not
+
+As we have selected apple compute and storage compartment with maximum 10 OCPUs 
+
+<img width="1240" height="330" alt="image" src="https://github.com/user-attachments/assets/71d99505-6a6d-4841-95ee-3644eb8c274f" />
+
+As we see in the above snap, 2 OCPUs are already in use and we are left with 8 OCUPs
+
+Lets try to exceed the set limit
+
+<img width="1511" height="678" alt="image" src="https://github.com/user-attachments/assets/6c68c5a2-0ec3-435e-9ac7-e90ef921c37d" />
+
+.
+
