@@ -105,3 +105,45 @@ Lets try to exceed the set limit
 
 .
 
+<img width="1505" height="542" alt="image" src="https://github.com/user-attachments/assets/0caec0c7-8ae9-40ad-8c8b-8ef39a566a09" />
+
+As we see in above snap, we are getting - API Error
+The following compartment quotas were exceeded
+
+### Important Observation — Availability Domain Scope
+
+During testing, it was observed that the OCI Compute quota is **scoped to the Availability Domain (AD)**.
+
+The configured quota was:
+
+```text
+Quota: 10 OCPUs
+Resource: E5 Compute
+Scope: Availability Domain
+```
+
+The compartment had existing E5 Compute resources consuming **2 OCPUs in AD-2**. A new **9-OCPU** E5 instance was then created in **AD-1**, and the instance was successfully provisioned.
+
+This occurred because the quota is evaluated **separately for each Availability Domain**.
+
+```text
+Compartment
+│
+├── AD-1
+│     ├── Used: 9 OCPUs
+│     └── Quota: 10 OCPUs
+│
+└── AD-2
+      ├── Used: 2 OCPUs
+      └── Quota: 10 OCPUs
+```
+
+Therefore, the 2 OCPUs consumed in AD-2 did not reduce the available quota in AD-1.
+
+The same behavior was verified in reverse: when attempting to create a 9-OCPU E5 instance in AD-2, the operation was rejected because the existing 2 OCPUs plus the requested 9 OCPUs would exceed the 10-OCPU quota applicable to AD-2.
+
+### Key Learning
+
+> **OCI Compute quotas with Availability Domain scope are evaluated independently for each AD. The quota should therefore not be interpreted as a single 10-OCPU limit shared across all Availability Domains.**
+
+This distinction is important when designing OCI resource-governance policies across multiple Availability Domains.
