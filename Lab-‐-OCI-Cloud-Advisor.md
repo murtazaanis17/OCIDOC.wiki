@@ -99,3 +99,9 @@ Step 7 - Go to work request and see the status of what has been implemented
 
 <img width="1505" height="392" alt="image" src="https://github.com/user-attachments/assets/ce05c96c-6889-44d6-a8e5-6f4b6be72850" />
 
+Step 8 -  If we will again check the recommendation status. The same resource is now reflecting in implemented filter.
+
+<img width="1207" height="550" alt="image" src="https://github.com/user-attachments/assets/33ac4ec0-5434-4334-a262-4653db94a56e" />
+
+
+ 
