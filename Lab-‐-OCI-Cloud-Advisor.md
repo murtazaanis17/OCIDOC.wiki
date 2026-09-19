@@ -49,3 +49,53 @@ Temporarily hides a recommendation for a specified period.
 **Dismiss**
 
 Removes a recommendation from the active recommendation list when you decide that the recommendation is not applicable or should not be acted upon.
+
+## Practical Lab — OCI Cloud Advisor
+
+Step 1 - Go to Navigation menu >> Governance & Administration >> Cloud Advisor >> Review the Cloud Advisor Dashboard
+
+<img width="1494" height="582" alt="image" src="https://github.com/user-attachments/assets/006fcbe7-aefd-4be0-929c-3014c28297f3" />
+
+
+Step 2 - Open the recommendations section, Review the recommendations generated for your tenancy.
+
+<img width="1457" height="583" alt="image" src="https://github.com/user-attachments/assets/2a08d4da-2533-44a1-95f6-c653ef42677e" />
+
+Step 3 - Select one recommendation. Review the recommendation details.
+
+<img width="591" height="443" alt="image" src="https://github.com/user-attachments/assets/cb804c1c-41ab-48e1-b5f7-ef98be759239" />
+
+
+<img width="986" height="422" alt="image" src="https://github.com/user-attachments/assets/83eff11a-6ae6-4fe4-9dea-4ca3ffa3a570" />
+
+
+Oracle confirms that this recommendation is generated when Cloud Advisor cannot see metrics from some running Compute instances. Enabling Compute Instance Monitoring allows Cloud Advisor to collect CPU utilization data and subsequently provide Compute recommendations.
+
+Step 4 - Click on Resource recommendations
+
+<img width="1029" height="590" alt="image" src="https://github.com/user-attachments/assets/12088c49-c8e3-477e-b7f7-a337470c8477" />
+
+As we can see in above snap, there is no pending actions for this recommendation in selected compartment.
+
+Step 5 - Let's have a look at another recommendation
+
+<img width="1201" height="540" alt="image" src="https://github.com/user-attachments/assets/f0d2d1fb-20c3-4f29-9a59-841f572a2a44" />
+
+here we see that 1 pending actions is there in this recommendation.
+
+Step 6 - Click on checkbox and then click on implement selected
+
+<img width="1218" height="464" alt="image" src="https://github.com/user-attachments/assets/328e72c8-dea9-439f-b389-6af676160bd4" />
+
+.
+
+<img width="1166" height="607" alt="image" src="https://github.com/user-attachments/assets/48256aa6-5499-41d2-ac5e-3fa608da0a20" />
+
+.
+
+<img width="1199" height="534" alt="image" src="https://github.com/user-attachments/assets/d7eecb10-9b2d-413f-8bd2-f8511778bdeb" />
+
+Step 7 - Go to work request and see the status of what has been implemented
+
+<img width="1505" height="392" alt="image" src="https://github.com/user-attachments/assets/ce05c96c-6889-44d6-a8e5-6f4b6be72850" />
+
