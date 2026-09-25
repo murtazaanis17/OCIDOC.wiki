@@ -1,0 +1,129 @@
+## What is DR (Disaster Recovery)
+
+- Disaster Recovery (DR) is the process of protecting applications, infrastructure and data against major failures and ensuring that the workload can be restored or operated from a secondary location when the primary environment becomes unavailable.
+
+The main objective of DR is to minimize:
+
+* RTO — Recovery Time Objective: How quickly the application needs to be restored.
+* RPO — Recovery Point Objective: How much data loss, measured in time, is acceptable.
+
+For example:
+
+If an application has an RTO of 30 minutes, the business expects the application to be recovered within 30 minutes after a disaster.
+
+If an application has an RPO of 5 minutes, the business can tolerate losing at most approximately 5 minutes of data.
+
+---
+
+## Explain HA vs DR
+
+This is very important for interviews.
+
+### High Availability — HA
+
+HA protects against failures within a region.
+
+Example:
+
+```
+OCI Region
+│
+├── Availability Domain
+│   ├── Fault Domain 1
+│   ├── Fault Domain 2
+│   └── Fault Domain 3
+│
+└── Application remains available
+```
+
+### Disaster Recovery — DR
+
+DR protects against a larger-scale failure, including a regional outage.
+
+```
+Primary Region                 DR Region
+     │                              │
+     │                              │
+     ▼                              ▼
+   Compute  ─────── DR ────────>  Compute
+   Storage  ─────── DR ────────>  Storage
+   Network  ─────── DR ────────>  Network
+```
+
+Oracle specifically recommends cross-region DR when protection against a region-wide outage is required.
+
+---
+
+## Hot vs Cold DR
+
+**Cold DR**
+
+In a cold DR environment, the secondary environment is not actively running the complete application.
+
+You maintain things such as:
+
+* Network configuration
+* Replicated/backup storage
+* Application configuration
+* Images/backups
+* Terraform/IaC
+* Required DNS/configuration
+
+When disaster occurs:
+
+```
+PRIMARY
+Application Running
+       │
+       │ Disaster
+       ▼
+DR REGION
+Create/Start Compute
+Attach Storage
+Start Application
+       │
+       ▼
+Application Available
+```
+
+**Advantages**
+
+* Lower cost
+* Fewer resources running continuously
+
+**Disadvantages**
+
+* Higher RTO
+* Recovery requires more steps
+
+**Hot DR**
+
+In a hot DR environment, the secondary environment is already running and synchronized as much as possible.
+
+```
+PRIMARY REGION                 DR REGION
+     │                              │
+     │   Continuous replication    │
+     ├─────────────────────────────►│
+     │                              │
+ Application                    Application
+   RUNNING                         RUNNING
+```
+
+During disaster:
+```
+Primary
+  X
+  │
+  │ Failover
+  ▼
+DR Region
+  │
+  ▼
+Traffic redirected
+```
+This provides much faster recovery, but costs more because resources are continuously running. Oracle describes warm standby and active/active as higher-cost DR strategies with progressively lower RTO/RPO targets.
+
+---
+
+## Practical Lab — Step-by-Step
