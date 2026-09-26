@@ -172,7 +172,17 @@ We will be creating the same hub and spoke architecture in DR region
 1. DR hub VCN created with CIDR - 10.0.2.0/24
 2. DR hub public subnet created with CIDR - 10.0.2.0/25 with IG, custom RT and SL
 
-3. DR Spoke VCN created with CIDR - 
+3. DR spoke VCN created with CIDR - 10.0.3.0/24
+4. DR spoke private subnet created with CIDR - 10.0.3.0/25 with custom RT and SL
+5. DR spoke public subnet created with CIDR - 10.0.3.128/26 with custom RT and SL
+
+Next we will create DRG and attach the HUB n SPOKE
+
+1. DR hub DRG is created in hub compartment.
+2. DR hub vcn attachment is created and attached in DR hub public subnet rt
+3. DR spoke vcn attachment is created and attached in DR spoke private subnet rt
+
+
 
 
 
