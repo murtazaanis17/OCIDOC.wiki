@@ -169,6 +169,11 @@ Go to: Networking >> Virtual Cloud Networks >> Create VCN
 
 We will be creating the same hub and spoke architecture in DR region
 
+1. DR hub VCN created with CIDR - 10.0.2.0/24
+2. DR hub public subnet created with CIDR - 10.0.2.0/25 with IG, custom RT and SL
+
+3. DR Spoke VCN created with CIDR - 
+
 
 
 
