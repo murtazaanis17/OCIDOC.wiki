@@ -182,6 +182,8 @@ Next we will create DRG and attach the HUB n SPOKE
 2. DR hub vcn attachment is created and attached in DR hub public subnet rt
 3. DR spoke vcn attachment is created and attached in DR spoke private subnet rt
 
+<img width="414" height="406" alt="image" src="https://github.com/user-attachments/assets/c7aad185-f2b8-466e-96f6-a3465db1a6dc" />
+
 
 
 
