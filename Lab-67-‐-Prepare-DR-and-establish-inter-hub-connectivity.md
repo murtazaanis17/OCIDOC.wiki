@@ -182,8 +182,17 @@ Next we will create DRG and attach the HUB n SPOKE
 2. DR hub vcn attachment is created and attached in DR hub public subnet rt
 3. DR spoke vcn attachment is created and attached in DR spoke private subnet rt
 
+Now we need to create loan balancer as well but before that we will provision instance first.
+
 <img width="414" height="406" alt="image" src="https://github.com/user-attachments/assets/c7aad185-f2b8-466e-96f6-a3465db1a6dc" />
 
+
+### STEP 4 — Resource Creation
+
+1. DR bastion server has been created under public subnet using custom image
+2. DR spoke instance has been created under private subnet using custom image
+
+### Step 5 - Establish hub and spoke connectivity
 
 
 
