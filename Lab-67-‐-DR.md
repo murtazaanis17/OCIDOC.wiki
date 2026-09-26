@@ -127,3 +127,49 @@ This provides much faster recovery, but costs more because resources are continu
 ---
 
 ## Practical Lab — Step-by-Step
+
+**Target architecture:-**
+```
+PRIMARY — Ashburn                         DR — Phoenix
+──────────────────                        ──────────────────
+
+Compartment                               Compartment
+     │                                         │
+     ├── VCN                                   ├── VCN
+     │    │                                    │
+     │    └── Public Subnet                    └── Public Subnet
+     │             │                                    │
+     │          Compute VM                         DR VM
+     │             │
+     │          Application
+     │
+     ├── Object Storage ────────────────► DR Object Storage
+     │
+     └── Load Balancer                         DR Load Balancer
+```
+
+Full Stack DR supports Compute, Block Volume groups, Object Storage and Load Balancers as DR resources.
+
+---
+
+### STEP 1 — Switch to your DR region
+
+In OCI Console, change the region from: US East (Ashburn) to US West (Phoenix)
+
+<img width="1264" height="484" alt="image" src="https://github.com/user-attachments/assets/47cecd74-edf1-4d5c-8859-a23e875bde36" />
+<img width="228" height="257" alt="image" src="https://github.com/user-attachments/assets/5316889f-f3b2-4e2e-9298-71372ae69598" />
+
+### STEP 2 — Create DR compartment
+
+We will not be creating any new compartment here. We will use the same tenancy compartment structure as primary.
+
+### STEP 3 — Create Network architecture
+
+Go to: Networking >> Virtual Cloud Networks >> Create VCN
+
+We will be creating the same hub and spoke architecture in DR region
+
+
+
+
+
