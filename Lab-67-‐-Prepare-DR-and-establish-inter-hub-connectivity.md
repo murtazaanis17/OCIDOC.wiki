@@ -186,11 +186,19 @@ Now we need to create loan balancer as well but before that we will provision in
 
 <img width="414" height="406" alt="image" src="https://github.com/user-attachments/assets/c7aad185-f2b8-466e-96f6-a3465db1a6dc" />
 
+---
 
 ### STEP 4 — Resource Creation
 
 1. DR bastion server has been created under public subnet using custom image
+
+<img width="1121" height="110" alt="image" src="https://github.com/user-attachments/assets/66276c1a-35ea-48ed-899d-98619e8df550" />
+
 2. DR spoke instance has been created under private subnet using custom image
+
+<img width="1126" height="108" alt="image" src="https://github.com/user-attachments/assets/b864a396-da02-4d45-a709-b8b424b37b03" />
+
+---
 
 ### Step 5 - Establish hub and spoke connectivity
 
