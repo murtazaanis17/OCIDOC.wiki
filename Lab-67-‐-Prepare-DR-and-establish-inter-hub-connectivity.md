@@ -202,8 +202,14 @@ Now we need to create loan balancer as well but before that we will provision in
 
 ### Step 5 - Establish hub and spoke connectivity
 
+As we can see, So far our network architecture and hub and spoke connectivity is working.
 
+<img width="654" height="173" alt="image" src="https://github.com/user-attachments/assets/9fb9472d-2cff-4dbd-a6ef-400b7c9951b2" />
 
+---
 
+### Step 6 - Push the code and create load balancer
+
+1. 
 
 
