@@ -70,5 +70,15 @@ Step 2 - Connect to the serial console, click on launch cloud shell connection
 
 Step 3 - Reboot the instance
 
+Go to Instance page >> Actions >> Reboot
+
+<img width="1223" height="259" alt="image" src="https://github.com/user-attachments/assets/2a6a9ba9-53ab-470b-82a8-ca75f62011e2" />
+
+Step 4 - Interrupt the GRUB boot process
+
+This is the important part. During reboot, you need to get to the GRUB menu. Depending on timing, press: Esc repeatedly
+
+
+
 
 
