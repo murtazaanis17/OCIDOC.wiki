@@ -218,10 +218,11 @@ As we can see, So far our network architecture and hub and spoke connectivity is
 
 <img width="791" height="504" alt="image" src="https://github.com/user-attachments/assets/5ef2d763-8976-40c1-b9c3-ce1a76705593" />
 
+---
 ### Step 7 - Configure data replication
 
 Configure Block Volume for the application VM if it has persistent block storage. Since we do not have such block storage we will skip this step.
-
+---
 ### Step 8 - Create Primary DR Protection Group
 
 1. Go to Primary region (Ashburn) >> Menu >> Migration & Recovery >> Disaster Recovery >> Create DR protection group
@@ -229,13 +230,13 @@ Configure Block Volume for the application VM if it has persistent block storage
 2. Give name, compartment, select the bucket, role unconfigured
 
 <img width="1005" height="646" alt="image" src="https://github.com/user-attachments/assets/eec2451b-4d3f-464f-ba05-ba30dff37ba4" />
-
+---
 ### Step 9 - Create Standby DR Protection Group
 
 1. Go to DR region (Phoenix) >> Menu >> Migration & Recovery >> Disaster Recovery >> Create DR protection group
 
 <img width="978" height="640" alt="image" src="https://github.com/user-attachments/assets/7fec5f00-acd0-4c32-9806-2c5e5f35326a" />
-
+---
 ### Step 10 - Associate primary and standby DRPG
 
 1. Go back to the Primary DRPG >> Choose Associate the DRPG role.
@@ -247,5 +248,28 @@ Configure Block Volume for the application VM if it has persistent block storage
 2. After association, OCI automatically establishes the opposite Standby relationship for the peer.
 
 <img width="1246" height="527" alt="image" src="https://github.com/user-attachments/assets/9f730fec-f4c6-44f5-863a-9f9347e7196c" />
+---
+### Step 11 - Add members to Primary DRPG
 
+1. Go to Primary DRPG >> Members >> Manage members >> Add member
 
+<img width="1189" height="610" alt="image" src="https://github.com/user-attachments/assets/ef97163b-8934-4b83-81e0-b5c3ba14813b" />
+
+2. Next add member and select load balancer in resource type
+
+<img width="868" height="416" alt="image" src="https://github.com/user-attachments/assets/1393a136-3d40-4d56-b70b-4f3d55bef3ca" />
+---
+### Step 12 -Add members to Standby DRPG
+
+1. Go to Standby DRPG >> Members >> Manage members >> Add member
+
+Add VM and load balancer
+
+<img width="1203" height="334" alt="image" src="https://github.com/user-attachments/assets/58a04e4f-b607-4496-9ca5-168d87caaaab" />
+
+---
+### Step 13 - Configure Load Balancer mapping
+
+1. Go to Primary DRPG >> manage members, click on load balancer and add the backend set and same process in DR region as well.
+
+<img width="852" height="355" alt="image" src="https://github.com/user-attachments/assets/e9fbbd1b-e523-4c13-9802-61a98cc0d18b" />
