@@ -218,6 +218,34 @@ As we can see, So far our network architecture and hub and spoke connectivity is
 
 <img width="791" height="504" alt="image" src="https://github.com/user-attachments/assets/5ef2d763-8976-40c1-b9c3-ce1a76705593" />
 
-### Step 7 - 
+### Step 7 - Configure data replication
+
+Configure Block Volume for the application VM if it has persistent block storage. Since we do not have such block storage we will skip this step.
+
+### Step 8 - Create Primary DR Protection Group
+
+1. Go to Primary region (Ashburn) >> Menu >> Migration & Recovery >> Disaster Recovery >> Create DR protection group
+
+2. Give name, compartment, select the bucket, role unconfigured
+
+<img width="1005" height="646" alt="image" src="https://github.com/user-attachments/assets/eec2451b-4d3f-464f-ba05-ba30dff37ba4" />
+
+### Step 9 - Create Standby DR Protection Group
+
+1. Go to DR region (Phoenix) >> Menu >> Migration & Recovery >> Disaster Recovery >> Create DR protection group
+
+<img width="978" height="640" alt="image" src="https://github.com/user-attachments/assets/7fec5f00-acd0-4c32-9806-2c5e5f35326a" />
+
+### Step 10 - Associate primary and standby DRPG
+
+1. Go back to the Primary DRPG >> Choose Associate the DRPG role.
+
+<img width="1194" height="621" alt="image" src="https://github.com/user-attachments/assets/6fa2f7f3-05bd-4824-a457-56ca3558deec" />
+
+<img width="1025" height="326" alt="image" src="https://github.com/user-attachments/assets/7b133c68-5c18-4578-b966-a63c83e011c3" />
+
+2. After association, OCI automatically establishes the opposite Standby relationship for the peer.
+
+<img width="1246" height="527" alt="image" src="https://github.com/user-attachments/assets/9f730fec-f4c6-44f5-863a-9f9347e7196c" />
 
 
