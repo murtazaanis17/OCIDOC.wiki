@@ -210,6 +210,14 @@ As we can see, So far our network architecture and hub and spoke connectivity is
 
 ### Step 6 - Push the code and create load balancer
 
-1. 
+1. Code has been added in the pvt instance and load balancer has been created.
+
+<img width="1178" height="470" alt="image" src="https://github.com/user-attachments/assets/f8e2b29e-5457-4eb0-9ba6-c913f6cee734" />
+
+2. As we can see the DR setup is up and running on its own.
+
+<img width="791" height="504" alt="image" src="https://github.com/user-attachments/assets/5ef2d763-8976-40c1-b9c3-ce1a76705593" />
+
+### Step 7 - 
 
 
