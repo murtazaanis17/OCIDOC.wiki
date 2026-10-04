@@ -125,3 +125,14 @@ Step 9 — Test the NEW SSH private key
 
 Go to puTTY and try to login with new pair of key
 
+<img width="587" height="146" alt="image" src="https://github.com/user-attachments/assets/03e38d68-ba88-4805-993a-3afa3c8f6678" />
+
+The key interview explanation
+
+If they ask:
+
+"You lost the private key of an OCI Linux instance. How would you recover access?"
+
+Say:
+
+"If I don't have the original private key, I can use an OCI Instance Console Connection to get out-of-band access to the instance. For Oracle Linux, I can interrupt the GRUB boot process and enter maintenance mode using rd.break. From the maintenance shell, I load the SELinux policy, remount the root filesystem as read-write, navigate to /home/opc/.ssh, back up the existing authorized_keys, and add a new public SSH key. After rebooting the instance, I can connect using the corresponding new private key."
