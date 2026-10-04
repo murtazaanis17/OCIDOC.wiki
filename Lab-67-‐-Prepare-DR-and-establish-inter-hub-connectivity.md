@@ -222,7 +222,9 @@ As we can see, So far our network architecture and hub and spoke connectivity is
 ### Step 7 - Configure data replication
 
 Configure Block Volume for the application VM if it has persistent block storage. Since we do not have such block storage we will skip this step.
+
 ---
+
 ### Step 8 - Create Primary DR Protection Group
 
 1. Go to Primary region (Ashburn) >> Menu >> Migration & Recovery >> Disaster Recovery >> Create DR protection group
