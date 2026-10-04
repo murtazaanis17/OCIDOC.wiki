@@ -121,7 +121,8 @@ Step 8 - Reboot
 ```
 The VM will reboot normally.
 
-Step 9 — Test the NEW SSH private key
+
+Step 10 — Test the NEW SSH private key
 
 Go to puTTY and try to login with new pair of key
 
