@@ -76,10 +76,52 @@ Go to Instance page >> Actions >> Reboot
 
 Step 4 - Interrupt the GRUB boot process
 
-This is the important part. During reboot, you need to get to the GRUB menu. Depending on timing, press: Esc repeatedly
+This is the important part. During reboot, you need to get to the GRUB menu. Depending on timing, press: Esc repeatedly and then press 'e'
 
+<img width="733" height="344" alt="image" src="https://github.com/user-attachments/assets/53f9b677-9e9f-43db-99db-7377c12d076f" />
 
+Step 5 - Boot into the maintenance shell
 
+<img width="528" height="354" alt="image" src="https://github.com/user-attachments/assets/6c9647e2-6d11-46d4-813a-961ce63e0a26" />
 
+Step 6 - Remount root as read/write
 
+```
+/bin/mount -o remount,rw /
+```
+```
+cd ~opc/.ssh
+```
+```
+ls -la
+```
+<img width="402" height="162" alt="image" src="https://github.com/user-attachments/assets/074e0d54-f2d9-4b4a-a4a7-bc0fd2715ebf" />
+
+Step 7 - Backup the existing key file
+
+```
+mv authorized_keys authorized_keys.old
+```
+Step 7 — Add your NEW public key
+
+```
+echo 'ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC/EszHErm2Fx6ys/107cgwZNwFP5C0SPQvcyZR5JQRbOEzceFMXXTEJLJV86bHQ8u6cC+m+QC2/3nUQbVWj8Nc1lItrhRSg5BazmyEPPCPDt3kY2axL3AcrMbI6HJw91zmPSsN47fQKU1JVYGO4+WlyS1qi5eo0m9ey+0rhIP20g50ZWhEQMUo6oMVQPVYGMZa57pIwjN6EkodAB5ZeWSYsSpPrGCSH6OHgWWL2tuBwAiLCKnklyNVGgohMZ/ZFjK1MB+Z263UCxWfxY8RmIEvQuu9GY9okKZvkhMNpXbbRu1KOEZ0s3xRdmYuaJgRqq2Eu17RKQQKhkUD/AfNgool ssh-key-2026-04-22' >> authorized_keys
+```
+```
+cat authorized_keys
+```
+You should see your new key.
+
+<img width="225" height="86" alt="image" src="https://github.com/user-attachments/assets/88eb4903-d896-4834-a94b-e0d81efdcf3e" />
+
+Step 8 - Reboot
+
+```
+/usr/sbin/reboot -f
+```
+The VM will reboot normally.
+
+Step 9 — Test the NEW SSH private key
+
+Go to puTTY and try to login with new pair of key
 
