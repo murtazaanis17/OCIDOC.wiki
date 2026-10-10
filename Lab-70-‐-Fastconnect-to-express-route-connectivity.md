@@ -76,4 +76,64 @@ A real end-to-end lab requires the appropriate FastConnect and ExpressRoute prov
 
 ## 5. Practical Step by Step Lab
 
-Step 1 - 
+### Prepare Azure Architecture
+
+Step 1 - Setup an account in Azure
+
+<img width="1516" height="587" alt="image" src="https://github.com/user-attachments/assets/9854fc2b-3c5d-48e3-b331-ed87ce9263f2" />
+
+---
+
+Step 2 - Create compartments/Subscription and Resource Group
+
+As we have created parent compartment > Child compartment in OCI, the same we need subscription and Resource group in Azure
+
+<img width="1384" height="534" alt="image" src="https://github.com/user-attachments/assets/2a26dd3c-66e7-4e12-a061-fb6e67d5e9fc" />
+
+We have a subscription created here, we will go ahead and create a resource group
+
+<img width="448" height="654" alt="image" src="https://github.com/user-attachments/assets/6bb99b39-7e63-4101-8a6b-f8c26d38d754" />
+
+<img width="1508" height="360" alt="image" src="https://github.com/user-attachments/assets/ddc9b3fe-335f-454d-bc90-648900397678" />
+
+---
+
+Step 3 - Create VCN/Virtual Network (Vnet)
+
+In OCI we call it VCN but in Azure we have Vnet
+
+<img width="559" height="654" alt="image" src="https://github.com/user-attachments/assets/bf458a82-382f-4c3e-ad05-fa97a2e6d145" />
+
+As we can see deployment is in progress
+
+<img width="1177" height="425" alt="image" src="https://github.com/user-attachments/assets/8dc544ed-0b7b-4c61-a77b-d0a92cd7251d" />
+
+---
+
+Step 4 - Create virtual network gateway
+
+We will create VNG with expressroute gateway 
+
+<img width="575" height="638" alt="image" src="https://github.com/user-attachments/assets/debfc115-ac7c-4f2e-9bbd-b7279212de17" />
+
+.
+
+<img width="1216" height="386" alt="image" src="https://github.com/user-attachments/assets/62730fd8-0c84-4628-8bf0-bec69b262c42" />
+
+---
+
+Step 5 - Next we will create virtual machine
+
+<img width="1269" height="516" alt="image" src="https://github.com/user-attachments/assets/91c560a0-b247-4aff-9d1f-b6c3daef4b53" />
+
+---
+
+Step 6 - Next we will have express route in place to connect with OCI fastconnect
+
+<img width="1224" height="446" alt="image" src="https://github.com/user-attachments/assets/11e70a8b-1dfc-4b9d-947e-30acc7b44036" />
+
+Step 7 - Connect VM using SSH using Azure CLI
+
+<img width="689" height="584" alt="image" src="https://github.com/user-attachments/assets/a4775e10-b37f-48ea-9eb1-f3ac1ca46909" />
+
+
