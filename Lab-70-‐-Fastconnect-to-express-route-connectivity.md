@@ -142,6 +142,7 @@ Step 7 - Connect VM using SSH using Azure CLI
 
 <img width="483" height="286" alt="image" src="https://github.com/user-attachments/assets/cf366e4f-8f42-4f75-8c8c-cd8adb3d2bee" />
 
+---
 
 ### Prepare OCI Architecture
 
@@ -155,21 +156,30 @@ Redundancy level = Single virtual circuit
 **2. Configuration**
 
 Virtual circuit
-Name = toAzureFC
-Compartment = hub_network_compartment
+
+Name = toAzureFC ||
+Compartment = hub_network_compartment ||
 Partner = Microsoft Azure: ExpressRoute
 
-Virtual circuit type = Private virtual circuit
-Traffic = All traffic
-Select DRG Compartment and DRG 
-bandwidth = 1GBPS
+Virtual circuit type = Private virtual circuit ||
+Traffic = All traffic ||
+Select DRG Compartment and DRG ||
+bandwidth = 1GBPS ||
 Partner Service Key = (We will get it from Azure)
 
 BGP IP addresses 
-172.17.0.2/30
-172.17.0.1/30
-172.17.0.6/30
-172.17.0.5/30
+
+Primary
+
+Customer BGP IPv4 address - 172.17.0.2/30
+
+Oracle BGP IPv4 address - 172.17.0.1/30
+
+Secondary
+
+Customer BGP IPv4 address - 172.17.0.6/30
+
+Oracle BGP IPv4 address - 172.17.0.5/30
 
 Review and Create
 
@@ -182,6 +192,8 @@ Review and Create
 Step 1 - Go to Azure Express route >> Connection >> Add connection
 
 <img width="954" height="457" alt="image" src="https://github.com/user-attachments/assets/9a92352b-54ca-45a2-be4d-bb8af33bd94a" />
+
+---
 
 Step 2 - In OCI, the FastConnect virtual circuit To-Azure-FC is Provisioned and the IPv4 BGP state is Up. The private connection between Azure and OCI is established. 
 
