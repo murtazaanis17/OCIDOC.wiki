@@ -132,8 +132,46 @@ Step 6 - Next we will have express route in place to connect with OCI fastconnec
 
 <img width="1224" height="446" alt="image" src="https://github.com/user-attachments/assets/11e70a8b-1dfc-4b9d-947e-30acc7b44036" />
 
+---
+
 Step 7 - Connect VM using SSH using Azure CLI
 
 <img width="689" height="584" alt="image" src="https://github.com/user-attachments/assets/a4775e10-b37f-48ea-9eb1-f3ac1ca46909" />
 
+.
+
+<img width="483" height="286" alt="image" src="https://github.com/user-attachments/assets/cf366e4f-8f42-4f75-8c8c-cd8adb3d2bee" />
+
+
+### Prepare OCI Architecture
+
+Step 1 - Login to OCI console, Go to Fastconnect >> Create fastconnect
+
+**1. Connection type**
+
+Connection type = FastConnect partner
+Redundancy level = Single virtual circuit
+
+**2. Configuration**
+
+Virtual circuit
+Name = toAzureFC
+Compartment = hub_network_compartment
+Partner = Microsoft Azure: ExpressRoute
+
+Virtual circuit type = Private virtual circuit
+Traffic = All traffic
+Select DRG Compartment and DRG 
+bandwidth = 1GBPS
+Partner Service Key = (We will get it from Azure)
+
+BGP IP addresses 
+172.17.0.2/30
+172.17.0.1/30
+172.17.0.6/30
+172.17.0.5/30
+
+Review and Create
+
+<img width="1253" height="344" alt="image" src="https://github.com/user-attachments/assets/ca15501b-2a3c-4ea1-88cc-d3a1f252625a" />
 
