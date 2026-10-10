@@ -175,3 +175,16 @@ Review and Create
 
 <img width="1253" height="344" alt="image" src="https://github.com/user-attachments/assets/ca15501b-2a3c-4ea1-88cc-d3a1f252625a" />
 
+---
+
+### Proceed to establish connection
+
+Step 1 - Go to Azure Express route >> Connection >> Add connection
+
+<img width="954" height="457" alt="image" src="https://github.com/user-attachments/assets/9a92352b-54ca-45a2-be4d-bb8af33bd94a" />
+
+Step 2 - In OCI, the FastConnect virtual circuit To-Azure-FC is Provisioned and the IPv4 BGP state is Up. The private connection between Azure and OCI is established. 
+
+<img width="1259" height="540" alt="image" src="https://github.com/user-attachments/assets/2d106319-b5d3-487d-9a18-86d0a68c1baf" />
+
+
