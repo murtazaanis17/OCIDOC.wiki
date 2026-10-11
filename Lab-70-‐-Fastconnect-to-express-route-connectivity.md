@@ -199,4 +199,20 @@ Step 2 - In OCI, the FastConnect virtual circuit To-Azure-FC is Provisioned and 
 
 <img width="1259" height="540" alt="image" src="https://github.com/user-attachments/assets/2d106319-b5d3-487d-9a18-86d0a68c1baf" />
 
+.
+
+<img width="1023" height="575" alt="image" src="https://github.com/user-attachments/assets/2ad344ff-04c6-4a5f-b919-e9348b606396" />
+
+---
+
+Step 3 - Go to DRG >> open DRG >> Attachments >> DRG route table >> Get all route rules
+
+<img width="1149" height="495" alt="image" src="https://github.com/user-attachments/assets/64d270a4-f71b-4625-b2e7-a600c541d3d3" />
+
+As we can see in above snap, next hope is there which is responsible for receiving traffic from Azure
+
+---
+
+Step 4 - We will now ping the Azure VM to bastion server and before that will update the necessary security rules.
+
 
