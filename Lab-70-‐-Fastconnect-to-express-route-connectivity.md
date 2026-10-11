@@ -215,4 +215,8 @@ As we can see in above snap, next hope is there which is responsible for receivi
 
 Step 4 - We will now ping the Azure VM to bastion server and before that will update the necessary security rules.
 
+<img width="495" height="126" alt="image" src="https://github.com/user-attachments/assets/fa20a193-2668-474a-b51b-d0a842d2e14a" />
+
+As we can see we have logged in to private vm of Azure. Now we will ping the private vm of OCI.
+
 
