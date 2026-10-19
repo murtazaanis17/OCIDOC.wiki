@@ -189,9 +189,112 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+---
 
 Step 2 - Go to object storage and create a bucket where the CSV file needs to be saved.
 
+<img width="1237" height="549" alt="image" src="https://github.com/user-attachments/assets/52870e5a-6c59-4258-8c47-deeb22b64e13" />
+
+---
+
+Step 3 - Go to Code Editor. Create a file for script and paste it there. 
+
+<img width="1074" height="410" alt="image" src="https://github.com/user-attachments/assets/4e9ae60e-ffa6-4f4e-9562-b2dfbc60fcae" />
+
+---
+
+Step 4 - Replace the dummy values for PARENT_COMPARTMENT_ID, BUCKET_NAME, and NAMESPACE at the top of the script.
+
+<img width="1033" height="322" alt="image" src="https://github.com/user-attachments/assets/aa462cd9-4a3b-4a4e-bdca-0ce2ee56d87c" />
+
+---
+
+Step 5 - Now run the below command to run the script
+
+```
+python3 script.py
+```
+
+<img width="849" height="300" alt="image" src="https://github.com/user-attachments/assets/21bbeb0b-e11d-4a81-94a7-0c70e07d629b" />
+
+---
+
+Step 6 - Go to Buckets >> compute_inventory_bucket >> Objects >> Download it
+
+<img width="1211" height="357" alt="image" src="https://github.com/user-attachments/assets/2f561997-f390-4538-b65c-2027bc369e92" />
+
+Step 7 - Open the CSV file 
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/murta/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/murta/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{text-align:center;
+	vertical-align:middle;
+	white-space:normal;}
+.xl64
+	{mso-number-format:"General Date";
+	text-align:center;
+	vertical-align:middle;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Instance   Name | Instance OCID | Compartment Name | Compartment OCID | Availability Domain | Fault Domain | Lifecycle State | Shape | Time Created | Primary Private IP | Primary Public IP
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+apple_app_instance | ocid1.instance.oc1.iad.anuwcljtrtr4eiqcfbsovp4uuookwav7krdpeqwclsvzyuttyv7mm2rczsra | apple_compute_and_storage_compartment | ocid1.compartment.oc1..aaaaaaaaz24ymxc7lzyh4jfmjuar6zf2okehx46yvajzori5wua3zzhvrdfa | WvQM:US-ASHBURN-AD-2 | FAULT-DOMAIN-1 | STOPPED | VM.Standard.E5.Flex | 12-09-2026 04:14 | 10.0.1.33 | N/A
+bastion_server1 | ocid1.instance.oc1.iad.anuwcljrrtr4eiqciymfpmui6t3kv7l4s5mseyieeduvqg4mhundmka7zxja | hub_compute_and_storage_compartment | ocid1.compartment.oc1..aaaaaaaa4zguv5s7453yfwj5fvsfplf6rdvnuqbh4vndj2sux4ieq7jwr67a | WvQM:US-ASHBURN-AD-1 | FAULT-DOMAIN-3 | STOPPED | VM.Standard.E5.Flex | 03-10-2026 18:34 | 10.0.0.102 | 129.213.27.101
 
 
 
+</body>
+
+</html>
