@@ -131,29 +131,76 @@ LB name - itsm_lb
 Choose visibility type - Public
 
 Assign a public IP address - Ephemeral
-Choose Networking - vcn = apple network, subnet = apple pub subnet
+
+<img width="1359" height="579" alt="image" src="https://github.com/user-attachments/assets/9ac750a1-f9be-4257-8404-49fc7215dfa8" />
+
+.
+
+Choose Networking - vcn = apple network, 
+
+subnet = apple pub subnet
+
+<img width="1106" height="509" alt="image" src="https://github.com/user-attachments/assets/349ad473-b340-4dbf-872a-26bdf56d1aa5" />
+
+.
+
+
 Bandwidth = min 10 and max 100
+
+<img width="1120" height="561" alt="image" src="https://github.com/user-attachments/assets/ce8c3f5c-b875-410d-a705-174c3ddaf8ee" />
+
+.
 
 **Click on Next - Choose backends**
 
 Specify a load balancing policy - Weighted round robin
+
 Select backend servers - apple private instance
+
+<img width="1219" height="614" alt="image" src="https://github.com/user-attachments/assets/6e3fe870-5d23-4a68-9a00-9d5b13265290" />
+
+.
+
 Specify health check policy -  protocol = tcp and rest as it is
+
+<img width="1126" height="442" alt="image" src="https://github.com/user-attachments/assets/6e2d34b5-65a3-4d72-8d26-1e550af5f6ee" />
+
+.
+
+
 Backend set - give it a name = apple_app_backend_set
+
 Security List - configure manually
+
 Session persistence - disable for now
+
+<img width="952" height="596" alt="image" src="https://github.com/user-attachments/assets/fc262c2f-d7ff-4a22-9ce3-e7f5694e9670" />
+
+.
 
 **Click on Next - Listener**
 
 Give the name of listener
+
 Advanced SSL - as it is
+
 Timeout - as it is
+
+<img width="931" height="430" alt="image" src="https://github.com/user-attachments/assets/f7e30772-b73f-48a9-b0a5-4ac4ee5cb072" />
+
+<img width="970" height="577" alt="image" src="https://github.com/user-attachments/assets/c3b52ee5-a01e-47d4-b219-c6aae0864f53" />
 
 **Click on Next - Manage logging**
 
 Error logs - enable
+
 Access logs - enable
+
 Request ID - as it is
+
+<img width="846" height="514" alt="image" src="https://github.com/user-attachments/assets/498dec7a-2687-4139-8e5b-955fdcd07f79" />
+
+<img width="985" height="598" alt="image" src="https://github.com/user-attachments/assets/894ac2f6-1c9e-4bf3-ba41-6b245e04599a" />
 
 Review and submit
 
