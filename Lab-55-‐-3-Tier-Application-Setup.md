@@ -127,7 +127,9 @@ c) Snap of DB subnet
 Enter the information below
 
 LB name - itsm_lb
+
 Choose visibility type - Public
+
 Assign a public IP address - Ephemeral
 Choose Networking - vcn = apple network, subnet = apple pub subnet
 Bandwidth = min 10 and max 100
